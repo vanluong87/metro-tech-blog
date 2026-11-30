@@ -102,4 +102,4 @@ File này điều phối agent tự động viết bài hàng ngày (xem `.claud
 - [x] Thiết kế hệ thống an ninh & giám sát CCTV thông minh trong ga metro — Uzbekistan (Tashkent) — `an-ninh-cctv-tashkent`
 - [x] Quản lý vận hành & chính sách giá vé metro trong giai đoạn đầu khai thác — Panama (Panama City) — `gia-ve-van-hanh-panama`
 - [x] Thi công móng & kết cấu ga ngầm ven biển ứng phó nước biển dâng — Algeria (Algiers) — `nen-mong-ven-bien-algiers`
-- [ ] Giám sát môi trường thi công (bụi, nước thải, chất lượng không khí) tại công trường metro đô thị — Belarus (Minsk) — `giam-sat-moi-truong-minsk`
+- [x] Giám sát môi trường thi công (bụi, nước thải, chất lượng không khí) tại công trường metro đô thị — Belarus (Minsk) — `giam-sat-moi-truong-minsk`
