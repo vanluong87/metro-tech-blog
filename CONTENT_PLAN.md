@@ -103,3 +103,18 @@ File này điều phối agent tự động viết bài hàng ngày (xem `.claud
 - [x] Quản lý vận hành & chính sách giá vé metro trong giai đoạn đầu khai thác — Panama (Panama City) — `gia-ve-van-hanh-panama`
 - [x] Thi công móng & kết cấu ga ngầm ven biển ứng phó nước biển dâng — Algeria (Algiers) — `nen-mong-ven-bien-algiers`
 - [x] Giám sát môi trường thi công (bụi, nước thải, chất lượng không khí) tại công trường metro đô thị — Belarus (Minsk) — `giam-sat-moi-truong-minsk`
+
+## Hàng chờ — Bổ sung (lô 5)
+
+- [x] Lựa chọn công nghệ đào hầm theo điều kiện địa chất & đô thị (TBM vs NATM vs Cut & Cover) — Venezuela (Caracas) — `lua-chon-cong-nghe-dao-ham-caracas`
+- [ ] Thi công tường vây & hố đào sâu bằng phương pháp top-down cho ga ngầm — Cộng hòa Dominica (Santo Domingo) — `tuong-vay-santo-domingo`
+- [ ] Hệ thống thông tin liên lạc vô tuyến & giám sát trong hầm (tunnel radio/leaky feeder) — Georgia (Tbilisi) — `thong-tin-vo-tuyen-tbilisi`
+- [ ] Vận hành tàu điện ngầm tự động hoàn toàn cấp độ GoA4 (driverless) — Thụy Sĩ (Lausanne Métro M2) — `tau-tu-dong-goa4-lausanne`
+- [ ] Thiết kế hệ thống thoát nước mưa & bơm chống ngập cho tuyến hầm metro — Armenia (Yerevan) — `thoat-nuoc-mua-ham-yerevan`
+- [ ] Quản lý đất đá thải & tái sử dụng vật liệu đào hầm (spoil management) — Bỉ (Brussels) — `quan-ly-dat-thai-brussels`
+- [ ] Thi công kết nối ga metro với nhà ga sân bay quốc tế — Tunisia (Tunis) — `ket-noi-san-bay-tunis`
+- [ ] Thiết kế hệ thống chống cháy & vật liệu chịu lửa cho kết cấu hầm, ga ngầm — Nam Phi (Gautrain) — `chong-chay-ket-cau-gautrain`
+- [ ] Giám sát biến dạng & chuyển vị công trình lân cận trong thi công hầm đô thị — Israel (Tel Aviv) — `giam-sat-bien-dang-tel-aviv`
+- [ ] Đào tạo nhân sự vận hành & chuyển giao công nghệ sau khi hoàn thành tuyến metro đầu tiên — Georgia (Tbilisi) — `chuyen-giao-cong-nghe-tbilisi`
+- [ ] Ứng dụng GIS & BIM trong quản lý tài sản hạ tầng metro sau vận hành — Bỉ (Brussels) — `gis-bim-quan-ly-brussels`
+- [ ] Thiết kế hệ thống chiếu sáng khẩn cấp & biển báo chỉ dẫn thoát hiểm trong ga ngầm — Israel (Tel Aviv) — `chieu-sang-khan-cap-tel-aviv`
