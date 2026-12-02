@@ -107,7 +107,7 @@ File này điều phối agent tự động viết bài hàng ngày (xem `.claud
 ## Hàng chờ — Bổ sung (lô 5)
 
 - [x] Lựa chọn công nghệ đào hầm theo điều kiện địa chất & đô thị (TBM vs NATM vs Cut & Cover) — Venezuela (Caracas) — `lua-chon-cong-nghe-dao-ham-caracas`
-- [ ] Thi công tường vây & hố đào sâu bằng phương pháp top-down cho ga ngầm — Cộng hòa Dominica (Santo Domingo) — `tuong-vay-santo-domingo`
+- [x] Thi công tường vây & hố đào sâu bằng phương pháp top-down cho ga ngầm — Cộng hòa Dominica (Santo Domingo) — `tuong-vay-santo-domingo`
 - [ ] Hệ thống thông tin liên lạc vô tuyến & giám sát trong hầm (tunnel radio/leaky feeder) — Georgia (Tbilisi) — `thong-tin-vo-tuyen-tbilisi`
 - [ ] Vận hành tàu điện ngầm tự động hoàn toàn cấp độ GoA4 (driverless) — Thụy Sĩ (Lausanne Métro M2) — `tau-tu-dong-goa4-lausanne`
 - [ ] Thiết kế hệ thống thoát nước mưa & bơm chống ngập cho tuyến hầm metro — Armenia (Yerevan) — `thoat-nuoc-mua-ham-yerevan`
