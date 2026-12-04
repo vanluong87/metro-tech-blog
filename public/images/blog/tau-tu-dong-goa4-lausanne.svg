@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <rect width="800" height="450" fill="#f3f5f4"/>
+
+  <!-- sky/background panel -->
+  <rect x="0" y="0" width="800" height="360" fill="#ffffff"/>
+  <rect x="0" y="0" width="800" height="360" fill="none" stroke="#d8dde1" stroke-width="2"/>
+
+  <!-- hilly terrain profile (Lausanne slope) -->
+  <path d="M0,330 L120,330 L260,230 L420,250 L560,150 L680,170 L800,110 L800,360 L0,360 Z"
+        fill="#dfe6de"/>
+  <path d="M0,330 L120,330 L260,230 L420,250 L560,150 L680,170 L800,110"
+        fill="none" stroke="#9fb09c" stroke-width="2"/>
+
+  <!-- elevated concrete guideway following the slope -->
+  <g stroke="#5a6270" stroke-width="4" fill="none">
+    <path d="M60,318 L240,222 L410,242 L540,146 L660,164 L760,112"/>
+  </g>
+  <g stroke="#8a8f98" stroke-width="10" fill="none" opacity="0.5">
+    <path d="M60,318 L240,222 L410,242 L540,146 L660,164 L760,112"/>
+  </g>
+  <!-- guideway support piers -->
+  <g stroke="#8a8f98" stroke-width="6">
+    <line x1="120" y1="300" x2="120" y2="340"/>
+    <line x1="300" y1="238" x2="300" y2="300"/>
+    <line x1="470" y1="196" x2="470" y2="300"/>
+    <line x1="620" y1="150" x2="620" y2="260"/>
+  </g>
+
+  <!-- rubber-tired automated train on the guideway, climbing the grade -->
+  <g transform="translate(380,160) rotate(-18)">
+    <rect x="-90" y="-26" width="180" height="46" rx="12" fill="#0a5c4a"/>
+    <rect x="-70" y="-14" width="26" height="20" rx="3" fill="#eafff6"/>
+    <rect x="-32" y="-14" width="26" height="20" rx="3" fill="#eafff6"/>
+    <rect x="6" y="-14" width="26" height="20" rx="3" fill="#eafff6"/>
+    <rect x="44" y="-14" width="26" height="20" rx="3" fill="#eafff6"/>
+    <!-- rubber tires -->
+    <circle cx="-60" cy="22" r="10" fill="#1a1d23"/>
+    <circle cx="-10" cy="22" r="10" fill="#1a1d23"/>
+    <circle cx="40" cy="22" r="10" fill="#1a1d23"/>
+  </g>
+  <text x="430" y="110" font-size="13" fill="#1a1d23" text-anchor="middle" font-weight="600">Tàu bánh lốp tự động / Automated rubber-tired train</text>
+
+  <!-- gradient angle callout -->
+  <g stroke="#0a5c4a" stroke-width="1.5" stroke-dasharray="4 3" fill="none">
+    <line x1="300" y1="238" x2="470" y2="238"/>
+    <line x1="470" y1="238" x2="470" y2="196"/>
+  </g>
+  <text x="385" y="255" font-size="12" fill="#0a5c4a" text-anchor="middle">độ dốc lớn / steep gradient</text>
+
+  <!-- platform screen doors at station (right side) -->
+  <rect x="620" y="80" width="140" height="60" fill="#8a8f98" opacity="0.15"/>
+  <g stroke="#5a6270" stroke-width="3">
+    <line x1="640" y1="60" x2="640" y2="120"/>
+    <line x1="665" y1="60" x2="665" y2="120"/>
+    <line x1="715" y1="60" x2="715" y2="120"/>
+    <line x1="740" y1="60" x2="740" y2="120"/>
+  </g>
+  <rect x="640" y="60" width="25" height="60" fill="#d8dde1" opacity="0.6"/>
+  <rect x="715" y="60" width="25" height="60" fill="#d8dde1" opacity="0.6"/>
+  <text x="690" y="50" font-size="11" fill="#5a6270" text-anchor="middle">ga với cửa chắn ke ga / station with PSDs</text>
+
+  <!-- OCC panel -->
+  <rect x="30" y="70" width="190" height="150" rx="8" fill="#f3f5f4" stroke="#8a8f98" stroke-width="2"/>
+  <text x="125" y="94" font-size="13" fill="#1a1d23" text-anchor="middle" font-weight="600">Trung tâm điều hành (OCC)</text>
+  <text x="125" y="110" font-size="10" fill="#5a6270" text-anchor="middle">Operations Control Center</text>
+  <rect x="48" y="122" width="70" height="46" rx="4" fill="#ffffff" stroke="#5a6270" stroke-width="1.5"/>
+  <rect x="132" y="122" width="70" height="46" rx="4" fill="#ffffff" stroke="#5a6270" stroke-width="1.5"/>
+  <g stroke="#8a8f98" stroke-width="1.5">
+    <line x1="56" y1="136" x2="104" y2="136"/>
+    <line x1="56" y1="148" x2="96" y2="148"/>
+    <line x1="140" y1="136" x2="188" y2="136"/>
+    <line x1="140" y1="148" x2="180" y2="148"/>
+  </g>
+  <text x="125" y="192" font-size="10" fill="#5a6270" text-anchor="middle">giám sát từ xa / remote monitoring</text>
+
+  <!-- comms link from train to OCC -->
+  <g stroke="#0a5c4a" stroke-width="2" stroke-dasharray="6 4" fill="none">
+    <path d="M310,150 C260,110 220,100 190,110"/>
+  </g>
+
+  <text x="400" y="400" font-size="15" fill="#1a1d23" text-anchor="middle" font-weight="600">
+    Metro bánh lốp tự động GoA4 trên địa hình dốc / GoA4 rubber-tired automated metro on steep terrain
+  </text>
+</svg>
