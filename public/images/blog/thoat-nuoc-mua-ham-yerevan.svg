@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <rect width="800" height="450" fill="#f3f5f4"/>
+
+  <!-- sky band -->
+  <rect x="0" y="0" width="800" height="90" fill="#eef1ee"/>
+
+  <!-- sloped ground surface (plateau terrain), higher at both ends, dipping in the middle -->
+  <path d="M0,90 L120,150 L260,185 L400,195 L540,185 L680,150 L800,90 L800,110 L680,170 L540,205 L400,215 L260,205 L120,170 L0,110 Z"
+        fill="#dfe6de" stroke="#9fb09c" stroke-width="2"/>
+
+  <!-- snow caps on upper slopes -->
+  <path d="M0,90 L60,120 L0,100 Z" fill="#ffffff"/>
+  <path d="M800,90 L740,120 L800,100 Z" fill="#ffffff"/>
+  <text x="40" y="78" font-size="11" fill="#5a6270">tan băng / snowmelt</text>
+  <text x="710" y="78" font-size="11" fill="#5a6270" text-anchor="end">mưa giông / storm</text>
+
+  <!-- rain marks near right slope -->
+  <g stroke="#7fa8d9" stroke-width="2" opacity="0.8">
+    <line x1="700" y1="30" x2="690" y2="55"/>
+    <line x1="730" y1="25" x2="720" y2="50"/>
+    <line x1="760" y1="35" x2="750" y2="60"/>
+  </g>
+
+  <!-- interceptor drains above each portal -->
+  <path d="M90,150 L170,175" stroke="#0a5c4a" stroke-width="4" stroke-dasharray="2 4"/>
+  <path d="M710,150 L630,175" stroke="#0a5c4a" stroke-width="4" stroke-dasharray="2 4"/>
+  <text x="90" y="142" font-size="10" fill="#0a5c4a" text-anchor="middle">mương chặn nước</text>
+  <text x="90" y="133" font-size="10" fill="#0a5c4a" text-anchor="middle">interceptor drain</text>
+  <text x="710" y="142" font-size="10" fill="#0a5c4a" text-anchor="middle">mương chặn nước</text>
+  <text x="710" y="133" font-size="10" fill="#0a5c4a" text-anchor="middle">interceptor drain</text>
+
+  <!-- tunnel body: V-shaped profile between two portals -->
+  <path d="M170,190 Q400,300 630,190 L630,230 Q400,340 170,230 Z" fill="#ffffff" stroke="#8a8f98" stroke-width="2"/>
+
+  <!-- portal openings -->
+  <rect x="150" y="190" width="24" height="40" fill="#5a6270"/>
+  <rect x="626" y="190" width="24" height="40" fill="#5a6270"/>
+  <text x="162" y="245" font-size="11" fill="#1a1d23" text-anchor="middle">cửa hầm</text>
+  <text x="638" y="245" font-size="11" fill="#1a1d23" text-anchor="middle">portal</text>
+
+  <!-- raised threshold marks at portals -->
+  <rect x="168" y="186" width="10" height="8" fill="#0a5c4a"/>
+  <rect x="622" y="186" width="10" height="8" fill="#0a5c4a"/>
+
+  <!-- invert drainage channel following the V profile -->
+  <path d="M174,224 Q400,320 626,224" fill="none" stroke="#5a6270" stroke-width="5"/>
+  <text x="400" y="222" font-size="11" fill="#5a6270" text-anchor="middle">rãnh thoát nước dọc đáy hầm / invert drainage channel</text>
+
+  <!-- intermediate manholes along the channel -->
+  <circle cx="290" cy="275" r="4" fill="#8a8f98"/>
+  <circle cx="510" cy="275" r="4" fill="#8a8f98"/>
+
+  <!-- low point sump + pump station -->
+  <rect x="355" y="305" width="90" height="46" rx="4" fill="#ffffff" stroke="#5a6270" stroke-width="2"/>
+  <text x="400" y="322" font-size="11" fill="#1a1d23" text-anchor="middle" font-weight="600">Trạm bơm</text>
+  <text x="400" y="334" font-size="9" fill="#5a6270" text-anchor="middle">pump station</text>
+  <circle cx="380" cy="344" r="8" fill="#0a5c4a"/>
+  <text x="380" y="347" font-size="8" fill="#ffffff" text-anchor="middle" font-weight="600">P1</text>
+  <circle cx="420" cy="344" r="8" fill="#0a5c4a"/>
+  <text x="420" y="347" font-size="8" fill="#ffffff" text-anchor="middle" font-weight="600">P2</text>
+
+  <!-- discharge pipe with check valve up to surface drainage -->
+  <path d="M445,330 C 520,330 540,260 540,200 L540,110" fill="none" stroke="#8a8f98" stroke-width="6"/>
+  <rect x="528" y="150" width="24" height="12" fill="#5a6270"/>
+  <text x="540" y="140" font-size="9" fill="#5a6270" text-anchor="middle">van một chiều / check valve</text>
+  <line x1="540" y1="110" x2="560" y2="85" stroke="#1a1d23" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="565" y="80" font-size="10" fill="#1a1d23">xả ra ngoài / to surface drainage</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1a1d23"/>
+    </marker>
+  </defs>
+
+  <text x="400" y="400" font-size="14" fill="#1a1d23" text-anchor="middle" font-weight="600">
+    Thoát nước &amp; bơm chống ngập tuyến hầm metro (trắc dọc chữ V) / Tunnel-line drainage &amp; flood pumping (V-profile)
+  </text>
+  <text x="400" y="420" font-size="11" fill="#5a6270" text-anchor="middle">
+    Yerevan, Armenia
+  </text>
+</svg>

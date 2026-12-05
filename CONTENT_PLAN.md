@@ -110,7 +110,7 @@ File này điều phối agent tự động viết bài hàng ngày (xem `.claud
 - [x] Thi công tường vây & hố đào sâu bằng phương pháp top-down cho ga ngầm — Cộng hòa Dominica (Santo Domingo) — `tuong-vay-santo-domingo`
 - [x] Hệ thống thông tin liên lạc vô tuyến & giám sát trong hầm (tunnel radio/leaky feeder) — Georgia (Tbilisi) — `thong-tin-vo-tuyen-tbilisi`
 - [x] Vận hành tàu điện ngầm tự động hoàn toàn cấp độ GoA4 (driverless) — Thụy Sĩ (Lausanne Métro M2) — `tau-tu-dong-goa4-lausanne`
-- [ ] Thiết kế hệ thống thoát nước mưa & bơm chống ngập cho tuyến hầm metro — Armenia (Yerevan) — `thoat-nuoc-mua-ham-yerevan`
+- [x] Thiết kế hệ thống thoát nước mưa & bơm chống ngập cho tuyến hầm metro — Armenia (Yerevan) — `thoat-nuoc-mua-ham-yerevan`
 - [ ] Quản lý đất đá thải & tái sử dụng vật liệu đào hầm (spoil management) — Bỉ (Brussels) — `quan-ly-dat-thai-brussels`
 - [ ] Thi công kết nối ga metro với nhà ga sân bay quốc tế — Tunisia (Tunis) — `ket-noi-san-bay-tunis`
 - [ ] Thiết kế hệ thống chống cháy & vật liệu chịu lửa cho kết cấu hầm, ga ngầm — Nam Phi (Gautrain) — `chong-chay-ket-cau-gautrain`
