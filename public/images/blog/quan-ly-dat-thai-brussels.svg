@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <rect width="800" height="450" fill="#f3f5f4"/>
+
+  <!-- three-stage sequence panels -->
+  <g>
+    <rect x="20" y="70" width="230" height="330" rx="8" fill="#ffffff" stroke="#d8dde1"/>
+    <rect x="285" y="70" width="230" height="330" rx="8" fill="#ffffff" stroke="#d8dde1"/>
+    <rect x="550" y="70" width="230" height="330" rx="8" fill="#ffffff" stroke="#d8dde1"/>
+  </g>
+
+  <!-- Stage 1: classification at tunnel face -->
+  <g>
+    <rect x="35" y="230" width="200" height="60" fill="#e2e8e1"/>
+    <circle cx="90" cy="200" r="30" fill="#8a8f98"/>
+    <circle cx="150" cy="190" r="22" fill="#5a6270"/>
+    <circle cx="195" cy="205" r="18" fill="#8a8f98"/>
+    <rect x="60" y="250" width="40" height="30" fill="#0a5c4a"/>
+    <rect x="115" y="250" width="40" height="30" fill="#e6c84a"/>
+    <rect x="170" y="250" width="40" height="30" fill="#5a6270"/>
+    <text x="80" y="300" font-size="10" fill="#1a1d23" text-anchor="middle">sạch</text>
+    <text x="135" y="300" font-size="10" fill="#1a1d23" text-anchor="middle">nhiễm nhẹ</text>
+    <text x="190" y="300" font-size="10" fill="#1a1d23" text-anchor="middle">nhiễm nặng</text>
+    <text x="135" y="120" font-size="13" fill="#1a1d23" text-anchor="middle" font-weight="600">Giai đoạn 1</text>
+    <text x="135" y="335" font-size="12" fill="#5a6270" text-anchor="middle">Phân loại tại gương hầm</text>
+    <text x="135" y="350" font-size="12" fill="#5a6270" text-anchor="middle">Classification at the face</text>
+  </g>
+
+  <!-- Stage 2: transport (barge + truck) -->
+  <g>
+    <rect x="300" y="250" width="200" height="40" fill="#cfe0ec"/>
+    <path d="M320,255 L480,255 L470,285 L330,285 Z" fill="#0a5c4a"/>
+    <rect x="350" y="235" width="30" height="20" fill="#5a6270"/>
+    <rect x="300" y="150" width="130" height="10" fill="#8a8f98"/>
+    <circle cx="315" cy="168" r="8" fill="#3a3f47"/>
+    <circle cx="340" cy="168" r="8" fill="#3a3f47"/>
+    <rect x="300" y="120" width="90" height="35" fill="#5a6270"/>
+    <rect x="390" y="130" width="25" height="25" fill="#8a8f98"/>
+    <text x="400" y="320" font-size="12" fill="#5a6270" text-anchor="middle">Vận chuyển: sà lan / xe tải</text>
+    <text x="400" y="335" font-size="12" fill="#5a6270" text-anchor="middle">Transport: barge / truck</text>
+    <text x="400" y="120" font-size="13" fill="#1a1d23" text-anchor="middle" font-weight="600">Giai đoạn 2</text>
+  </g>
+
+  <!-- Stage 3: reuse -->
+  <g>
+    <rect x="565" y="230" width="200" height="60" fill="#e2e8e1"/>
+    <path d="M580,290 L600,240 L640,240 L650,290 Z" fill="#0a5c4a"/>
+    <rect x="660" y="255" width="60" height="35" fill="#8a8f98"/>
+    <rect x="665" y="260" width="20" height="10" fill="#f3f5f4"/>
+    <rect x="690" y="260" width="20" height="10" fill="#f3f5f4"/>
+    <rect x="665" y="275" width="20" height="10" fill="#f3f5f4"/>
+    <rect x="690" y="275" width="20" height="10" fill="#f3f5f4"/>
+    <text x="620" y="310" font-size="11" fill="#5a6270" text-anchor="middle">đắp nền</text>
+    <text x="690" y="310" font-size="11" fill="#5a6270" text-anchor="middle">cốt liệu tái chế</text>
+    <text x="665" y="120" font-size="13" fill="#1a1d23" text-anchor="middle" font-weight="600">Giai đoạn 3</text>
+    <text x="665" y="335" font-size="12" fill="#5a6270" text-anchor="middle">Tái sử dụng / xử lý</text>
+    <text x="665" y="350" font-size="12" fill="#5a6270" text-anchor="middle">Reuse / treatment</text>
+  </g>
+
+  <!-- arrows between panels -->
+  <line x1="255" y1="215" x2="280" y2="215" stroke="#1a1d23" stroke-width="3" marker-end="url(#arrow3)"/>
+  <line x1="520" y1="215" x2="545" y2="215" stroke="#1a1d23" stroke-width="3" marker-end="url(#arrow3)"/>
+  <defs>
+    <marker id="arrow3" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1a1d23"/>
+    </marker>
+  </defs>
+
+  <text x="400" y="35" font-size="15" fill="#1a1d23" text-anchor="middle" font-weight="600">
+    Quản lý đất đá thải &amp; tái sử dụng vật liệu đào hầm / Spoil management &amp; reuse
+  </text>
+</svg>
