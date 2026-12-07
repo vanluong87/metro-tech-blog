@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <rect width="800" height="450" fill="#f3f5f4"/>
+
+  <!-- ground line -->
+  <line x1="0" y1="260" x2="800" y2="260" stroke="#9fb09c" stroke-width="2"/>
+
+  <!-- airport terminal building (above ground, right side) -->
+  <g>
+    <rect x="520" y="150" width="240" height="110" fill="#ffffff" stroke="#8a8f98" stroke-width="1.5"/>
+    <rect x="520" y="140" width="240" height="12" fill="#5a6270"/>
+    <!-- roof peak -->
+    <path d="M520,140 L640,105 L760,140 Z" fill="#8a8f98"/>
+    <!-- windows -->
+    <rect x="540" y="175" width="26" height="26" fill="#d8dde1"/>
+    <rect x="585" y="175" width="26" height="26" fill="#d8dde1"/>
+    <rect x="630" y="175" width="26" height="26" fill="#d8dde1"/>
+    <rect x="675" y="175" width="26" height="26" fill="#d8dde1"/>
+    <rect x="720" y="175" width="26" height="26" fill="#d8dde1"/>
+    <text x="640" y="235" font-size="13" fill="#1a1d23" text-anchor="middle" font-weight="600">Nhà ga sân bay</text>
+    <text x="640" y="250" font-size="11" fill="#5a6270" text-anchor="middle">Airport terminal</text>
+  </g>
+
+  <!-- aircraft tail icon to signal airside -->
+  <g transform="translate(700,118) scale(0.9)">
+    <path d="M0,0 L34,-6 L40,2 L10,10 Z" fill="#8a8f98"/>
+  </g>
+
+  <!-- underground metro station box (left side, below grade) -->
+  <g>
+    <rect x="40" y="280" width="220" height="130" fill="#e2e8e1" stroke="#8a8f98" stroke-width="1.5"/>
+    <rect x="60" y="300" width="180" height="40" fill="#ffffff" stroke="#d8dde1"/>
+    <text x="150" y="325" font-size="11" fill="#5a6270" text-anchor="middle">Sảnh ga / Station hall</text>
+    <!-- platform + train hint -->
+    <rect x="60" y="355" width="180" height="35" fill="#0a5c4a"/>
+    <text x="150" y="377" font-size="12" fill="#ffffff" text-anchor="middle">Ga metro ngầm</text>
+    <text x="150" y="420" font-size="12" fill="#1a1d23" text-anchor="middle" font-weight="600">Ga metro</text>
+    <text x="150" y="435" font-size="11" fill="#5a6270" text-anchor="middle">Underground metro station</text>
+  </g>
+
+  <!-- covered pedestrian connecting corridor -->
+  <g>
+    <path d="M260,330 L500,330 L500,360 L260,360 Z" fill="#ffffff" stroke="#8a8f98" stroke-width="1.5"/>
+    <!-- roof hatching to indicate covered walkway -->
+    <line x1="275" y1="330" x2="265" y2="360" stroke="#d8dde1" stroke-width="2"/>
+    <line x1="305" y1="330" x2="295" y2="360" stroke="#d8dde1" stroke-width="2"/>
+    <line x1="335" y1="330" x2="325" y2="360" stroke="#d8dde1" stroke-width="2"/>
+    <line x1="365" y1="330" x2="355" y2="360" stroke="#d8dde1" stroke-width="2"/>
+    <line x1="395" y1="330" x2="385" y2="360" stroke="#d8dde1" stroke-width="2"/>
+    <line x1="425" y1="330" x2="415" y2="360" stroke="#d8dde1" stroke-width="2"/>
+    <line x1="455" y1="330" x2="445" y2="360" stroke="#d8dde1" stroke-width="2"/>
+    <line x1="485" y1="330" x2="475" y2="360" stroke="#d8dde1" stroke-width="2"/>
+    <!-- arrow showing passenger flow -->
+    <line x1="270" y1="345" x2="490" y2="345" stroke="#0a5c4a" stroke-width="3" marker-end="url(#arrowAirport)"/>
+    <text x="380" y="300" font-size="12" fill="#1a1d23" text-anchor="middle" font-weight="600">Hành lang kết nối có mái che</text>
+    <text x="380" y="315" font-size="11" fill="#5a6270" text-anchor="middle">Covered connecting corridor</text>
+  </g>
+
+  <!-- structural interface marker between the two structures -->
+  <line x1="500" y1="260" x2="500" y2="410" stroke="#e6c84a" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="500" y="425" font-size="10" fill="#8a8f98" text-anchor="middle">Giao diện kết cấu / Structural interface</text>
+
+  <defs>
+    <marker id="arrowAirport" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0a5c4a"/>
+    </marker>
+  </defs>
+
+  <text x="400" y="35" font-size="16" fill="#1a1d23" text-anchor="middle" font-weight="600">
+    Kết nối ga metro – nhà ga sân bay / Metro–airport terminal link
+  </text>
+</svg>
