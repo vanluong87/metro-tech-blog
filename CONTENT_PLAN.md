@@ -114,7 +114,7 @@ File này điều phối agent tự động viết bài hàng ngày (xem `.claud
 - [x] Quản lý đất đá thải & tái sử dụng vật liệu đào hầm (spoil management) — Bỉ (Brussels) — `quan-ly-dat-thai-brussels`
 - [x] Thi công kết nối ga metro với nhà ga sân bay quốc tế — Tunisia (Tunis) — `ket-noi-san-bay-tunis`
 - [x] Thiết kế hệ thống chống cháy & vật liệu chịu lửa cho kết cấu hầm, ga ngầm — Nam Phi (Gautrain) — `chong-chay-ket-cau-gautrain`
-- [ ] Giám sát biến dạng & chuyển vị công trình lân cận trong thi công hầm đô thị — Israel (Tel Aviv) — `giam-sat-bien-dang-tel-aviv`
+- [x] Giám sát biến dạng & chuyển vị công trình lân cận trong thi công hầm đô thị — Israel (Tel Aviv) — `giam-sat-bien-dang-tel-aviv`
 - [ ] Đào tạo nhân sự vận hành & chuyển giao công nghệ sau khi hoàn thành tuyến metro đầu tiên — Georgia (Tbilisi) — `chuyen-giao-cong-nghe-tbilisi`
 - [ ] Ứng dụng GIS & BIM trong quản lý tài sản hạ tầng metro sau vận hành — Bỉ (Brussels) — `gis-bim-quan-ly-brussels`
 - [ ] Thiết kế hệ thống chiếu sáng khẩn cấp & biển báo chỉ dẫn thoát hiểm trong ga ngầm — Israel (Tel Aviv) — `chieu-sang-khan-cap-tel-aviv`
