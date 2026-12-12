@@ -117,4 +117,4 @@ File này điều phối agent tự động viết bài hàng ngày (xem `.claud
 - [x] Giám sát biến dạng & chuyển vị công trình lân cận trong thi công hầm đô thị — Israel (Tel Aviv) — `giam-sat-bien-dang-tel-aviv`
 - [x] Đào tạo nhân sự vận hành & chuyển giao công nghệ sau khi hoàn thành tuyến metro đầu tiên — Georgia (Tbilisi) — `chuyen-giao-cong-nghe-tbilisi`
 - [x] Ứng dụng GIS & BIM trong quản lý tài sản hạ tầng metro sau vận hành — Bỉ (Brussels) — `gis-bim-quan-ly-brussels`
-- [ ] Thiết kế hệ thống chiếu sáng khẩn cấp & biển báo chỉ dẫn thoát hiểm trong ga ngầm — Israel (Tel Aviv) — `chieu-sang-khan-cap-tel-aviv`
+- [x] Thiết kế hệ thống chiếu sáng khẩn cấp & biển báo chỉ dẫn thoát hiểm trong ga ngầm — Israel (Tel Aviv) — `chieu-sang-khan-cap-tel-aviv`
