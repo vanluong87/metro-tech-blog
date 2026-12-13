@@ -118,3 +118,18 @@ File này điều phối agent tự động viết bài hàng ngày (xem `.claud
 - [x] Đào tạo nhân sự vận hành & chuyển giao công nghệ sau khi hoàn thành tuyến metro đầu tiên — Georgia (Tbilisi) — `chuyen-giao-cong-nghe-tbilisi`
 - [x] Ứng dụng GIS & BIM trong quản lý tài sản hạ tầng metro sau vận hành — Bỉ (Brussels) — `gis-bim-quan-ly-brussels`
 - [x] Thiết kế hệ thống chiếu sáng khẩn cấp & biển báo chỉ dẫn thoát hiểm trong ga ngầm — Israel (Tel Aviv) — `chieu-sang-khan-cap-tel-aviv`
+
+## Hàng chờ — Bổ sung (lô 6)
+
+- [x] Thiết kế hệ thống ray nổi (Floating Slab Track) cách ly rung động cho đoạn hầm qua khu vực nhạy cảm — Tây Ban Nha (Barcelona) — `cach-chan-duong-ray-barcelona`
+- [ ] Công nghệ phanh tái sinh & hiệu quả năng lượng cho đoàn tàu metro — Trung Quốc (Bắc Kinh) — `phanh-tai-sinh-beijing`
+- [ ] Thiết kế & bảo trì hệ thống thang cuốn, thang máy trong ga metro — Nga (Saint Petersburg) — `thang-cuon-thang-may-saint-petersburg`
+- [ ] Mô phỏng lưu lượng hành khách & quản lý đám đông giờ cao điểm trong ga metro — Nhật Bản (Osaka) — `mo-phong-luu-luong-osaka`
+- [ ] Sản xuất & vận chuyển đốt hầm bê tông đúc sẵn (precast tunnel segments) — Ý (Milan) — `doan-ham-duc-san-milan`
+- [ ] An ninh mạng (cybersecurity) cho hệ thống SCADA & tín hiệu điều khiển tàu metro — Hàn Quốc (Daegu) — `an-ninh-mang-scada-daegu`
+- [ ] Truyền thông cộng đồng & quản lý tác động xã hội trong thi công metro đô thị — Canada (Montreal) — `truyen-thong-cong-dong-montreal`
+- [ ] Ứng phó sự cố ngập nước khẩn cấp & hệ thống kiểm soát lũ trong hầm đang vận hành — Hà Lan (Rotterdam) — `ung-pho-ngap-nuoc-ham-rotterdam`
+- [ ] Tích hợp hệ thống metro với mạng đường sắt quốc gia liên vùng (regional/intercity rail interchange) — Đức (Berlin) — `tich-hop-duong-sat-lien-vung-berlin`
+- [ ] Logistics thi công trong không gian đô thị chật hẹp (xử lý đất thải, tập kết vật tư) — Pháp (Lyon) — `logistics-thi-cong-lyon`
+- [ ] Đánh giá tuổi thọ công trình & lập kế hoạch thay thế thiết bị theo chu kỳ (life-cycle asset management) — Vương quốc Anh (Glasgow) — `chu-ky-thay-the-thiet-bi-glasgow`
+- [ ] Mở rộng giao thông công cộng kết hợp chuyển đổi hạ tầng đường sắt cũ (urban rail conversion) — Nigeria (Lagos) — `chuyen-doi-ha-tang-lagos`
