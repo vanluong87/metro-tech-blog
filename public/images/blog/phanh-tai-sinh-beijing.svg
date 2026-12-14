@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <rect width="800" height="450" fill="#f3f5f4"/>
+
+  <!-- track panel -->
+  <rect x="40" y="260" width="720" height="12" fill="#8a8f98"/>
+  <rect x="40" y="280" width="720" height="8" fill="#8a8f98" opacity="0.6"/>
+
+  <!-- overhead contact line -->
+  <line x1="60" y1="90" x2="740" y2="90" stroke="#5a6270" stroke-width="3"/>
+  <g stroke="#5a6270" stroke-width="3">
+    <line x1="120" y1="40" x2="120" y2="90"/>
+    <line x1="400" y1="40" x2="400" y2="90"/>
+    <line x1="680" y1="40" x2="680" y2="90"/>
+  </g>
+  <text x="400" y="30" font-size="13" fill="#5a6270" text-anchor="middle">đường dây tiếp xúc / contact line (OCS)</text>
+
+  <!-- braking train (left) -->
+  <g>
+    <rect x="80" y="200" width="150" height="60" rx="10" fill="#8a8f98"/>
+    <rect x="95" y="212" width="35" height="24" rx="3" fill="#eef1f0"/>
+    <rect x="140" y="212" width="35" height="24" rx="3" fill="#eef1f0"/>
+    <rect x="185" y="212" width="35" height="24" rx="3" fill="#eef1f0"/>
+    <circle cx="105" cy="262" r="9" fill="#2c3139"/>
+    <circle cx="205" cy="262" r="9" fill="#2c3139"/>
+    <line x1="155" y1="200" x2="155" y2="95" stroke="#5a6270" stroke-width="2"/>
+  </g>
+  <text x="155" y="285" font-size="13" fill="#1a1d23" text-anchor="middle" font-weight="600">Tàu đang phanh</text>
+  <text x="155" y="300" font-size="12" fill="#5a6270" text-anchor="middle">Braking train (motor → generator)</text>
+
+  <!-- generator icon -->
+  <circle cx="155" cy="160" r="22" fill="#0a5c4a"/>
+  <text x="155" y="165" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">G</text>
+
+  <!-- energy flow arrow along contact line -->
+  <path d="M230,90 L560,90" stroke="#0a5c4a" stroke-width="4" marker-end="url(#arrowgreen)"/>
+  <text x="395" y="78" font-size="13" fill="#0a5c4a" text-anchor="middle" font-weight="600">năng lượng tái sinh / regenerated energy</text>
+
+  <!-- accelerating train (right) -->
+  <g>
+    <rect x="570" y="200" width="150" height="60" rx="10" fill="#0a5c4a"/>
+    <rect x="585" y="212" width="35" height="24" rx="3" fill="#eafff6"/>
+    <rect x="630" y="212" width="35" height="24" rx="3" fill="#eafff6"/>
+    <rect x="675" y="212" width="35" height="24" rx="3" fill="#eafff6"/>
+    <circle cx="595" cy="262" r="9" fill="#2c3139"/>
+    <circle cx="695" cy="262" r="9" fill="#2c3139"/>
+    <line x1="645" y1="200" x2="645" y2="95" stroke="#5a6270" stroke-width="2"/>
+  </g>
+  <text x="645" y="285" font-size="13" fill="#1a1d23" text-anchor="middle" font-weight="600">Tàu đang tăng tốc</text>
+  <text x="645" y="300" font-size="12" fill="#5a6270" text-anchor="middle">Accelerating train (receives power)</text>
+
+  <!-- motor icon -->
+  <circle cx="645" cy="160" r="22" fill="#5a6270"/>
+  <text x="645" y="165" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">M</text>
+
+  <!-- wayside storage branch -->
+  <path d="M395,90 L395,330" stroke="#8a8f98" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect x="335" y="330" width="120" height="55" rx="8" fill="#d8dde1" stroke="#8a8f98" stroke-width="2"/>
+  <text x="395" y="355" font-size="12" fill="#1a1d23" text-anchor="middle" font-weight="600">Lưu trữ năng lượng</text>
+  <text x="395" y="372" font-size="11" fill="#5a6270" text-anchor="middle">Wayside storage (supercapacitor)</text>
+
+  <defs>
+    <marker id="arrowgreen" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0a5c4a"/>
+    </marker>
+  </defs>
+
+  <text x="400" y="425" font-size="14" fill="#1a1d23" text-anchor="middle" font-weight="600">
+    Sơ đồ nguyên lý phanh tái sinh / Regenerative braking energy flow
+  </text>
+</svg>
