@@ -123,7 +123,7 @@ File này điều phối agent tự động viết bài hàng ngày (xem `.claud
 
 - [x] Thiết kế hệ thống ray nổi (Floating Slab Track) cách ly rung động cho đoạn hầm qua khu vực nhạy cảm — Tây Ban Nha (Barcelona) — `cach-chan-duong-ray-barcelona`
 - [x] Công nghệ phanh tái sinh & hiệu quả năng lượng cho đoàn tàu metro — Trung Quốc (Bắc Kinh) — `phanh-tai-sinh-beijing`
-- [ ] Thiết kế & bảo trì hệ thống thang cuốn, thang máy trong ga metro — Nga (Saint Petersburg) — `thang-cuon-thang-may-saint-petersburg`
+- [x] Thiết kế & bảo trì hệ thống thang cuốn, thang máy trong ga metro — Nga (Saint Petersburg) — `thang-cuon-thang-may-saint-petersburg`
 - [ ] Mô phỏng lưu lượng hành khách & quản lý đám đông giờ cao điểm trong ga metro — Nhật Bản (Osaka) — `mo-phong-luu-luong-osaka`
 - [ ] Sản xuất & vận chuyển đốt hầm bê tông đúc sẵn (precast tunnel segments) — Ý (Milan) — `doan-ham-duc-san-milan`
 - [ ] An ninh mạng (cybersecurity) cho hệ thống SCADA & tín hiệu điều khiển tàu metro — Hàn Quốc (Daegu) — `an-ninh-mang-scada-daegu`

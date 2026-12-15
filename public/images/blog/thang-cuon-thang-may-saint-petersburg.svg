@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <rect width="800" height="450" fill="#f3f5f4"/>
+
+  <!-- ground layers -->
+  <rect x="0" y="0" width="800" height="70" fill="#e7ebe6"/>
+  <rect x="0" y="70" width="800" height="330" fill="#dfe6de"/>
+  <rect x="0" y="400" width="800" height="50" fill="#d3ddd2"/>
+
+  <!-- ground surface -->
+  <line x1="0" y1="70" x2="800" y2="70" stroke="#9fb09c" stroke-width="2"/>
+  <g stroke="#9fb09c" stroke-width="2">
+    <line x1="40" y1="70" x2="30" y2="55"/>
+    <line x1="90" y1="70" x2="80" y2="55"/>
+    <line x1="700" y1="70" x2="690" y2="55"/>
+    <line x1="750" y1="70" x2="740" y2="55"/>
+  </g>
+
+  <!-- concourse building at surface -->
+  <rect x="60" y="35" width="150" height="35" fill="#eef1f0" stroke="#5a6270" stroke-width="2"/>
+  <text x="135" y="57" font-size="12" fill="#1a1d23" text-anchor="middle" font-weight="600">Sảnh ga / Concourse</text>
+
+  <!-- deep clay layer label -->
+  <rect x="0" y="230" width="800" height="90" fill="#cfd9ce" opacity="0.6"/>
+  <text x="620" y="280" font-size="12" fill="#4d5b4c" text-anchor="middle">lớp đất sét ổn định / stable clay layer</text>
+
+  <!-- long inclined escalator shaft -->
+  <g>
+    <polygon points="140,70 210,70 420,355 350,355" fill="#eef1f0" stroke="#5a6270" stroke-width="2"/>
+    <!-- escalator steps (simplified ladder pattern) -->
+    <g stroke="#8a8f98" stroke-width="2">
+      <line x1="155" y1="88" x2="195" y2="88"/>
+      <line x1="185" y1="118" x2="225" y2="118"/>
+      <line x1="215" y1="148" x2="255" y2="148"/>
+      <line x1="245" y1="178" x2="285" y2="178"/>
+      <line x1="275" y1="208" x2="315" y2="208"/>
+      <line x1="305" y1="238" x2="345" y2="238"/>
+      <line x1="335" y1="268" x2="375" y2="268"/>
+      <line x1="355" y1="298" x2="395" y2="298"/>
+      <line x1="370" y1="328" x2="410" y2="328"/>
+    </g>
+    <!-- handrail accent lines -->
+    <line x1="140" y1="70" x2="350" y2="355" stroke="#0a5c4a" stroke-width="3"/>
+    <line x1="210" y1="70" x2="420" y2="355" stroke="#0a5c4a" stroke-width="3"/>
+    <text x="300" y="195" font-size="13" fill="#0a5c4a" text-anchor="middle" font-weight="600" transform="rotate(66 300 195)">thang cuốn dài / long escalator</text>
+  </g>
+
+  <!-- intermediate landing -->
+  <rect x="245" y="195" width="60" height="16" fill="#d8dde1" stroke="#5a6270" stroke-width="1.5"/>
+  <text x="275" y="190" font-size="10" fill="#5a6270" text-anchor="middle">chiếu nghỉ / landing</text>
+
+  <!-- elevator shaft beside escalator -->
+  <rect x="470" y="70" width="60" height="285" fill="#eef1f0" stroke="#5a6270" stroke-width="2"/>
+  <rect x="480" y="300" width="40" height="45" rx="3" fill="#0a5c4a"/>
+  <text x="500" y="327" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="600">&#9632;</text>
+  <text x="500" y="60" font-size="12" fill="#1a1d23" text-anchor="middle" font-weight="600">Thang máy</text>
+  <text x="500" y="382" font-size="11" fill="#5a6270" text-anchor="middle">elevator (accessibility)</text>
+
+  <!-- attendant point at escalator base -->
+  <circle cx="420" cy="355" r="10" fill="#5a6270"/>
+  <circle cx="420" cy="339" r="7" fill="#5a6270"/>
+  <text x="420" y="395" font-size="10" fill="#5a6270" text-anchor="middle">nhân viên trực</text>
+  <text x="420" y="408" font-size="10" fill="#5a6270" text-anchor="middle">attendant</text>
+
+  <!-- platform at bottom -->
+  <rect x="330" y="355" width="340" height="45" fill="#ffffff" stroke="#8a8f98" stroke-width="2"/>
+  <text x="600" y="382" font-size="12" fill="#1a1d23" text-anchor="middle" font-weight="600">Sân ga ngầm sâu / Deep platform</text>
+
+  <text x="400" y="430" font-size="14" fill="#1a1d23" text-anchor="middle" font-weight="600">
+    Thang cuốn &amp; thang máy ga ngầm sâu / Deep-station escalators &amp; elevators
+  </text>
+</svg>
