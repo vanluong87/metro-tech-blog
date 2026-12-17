@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <rect width="800" height="450" fill="#f3f5f4"/>
+
+  <!-- four-stage sequence panels -->
+  <g>
+    <rect x="20" y="70" width="175" height="300" rx="8" fill="#ffffff" stroke="#d8dde1"/>
+    <rect x="212" y="70" width="175" height="300" rx="8" fill="#ffffff" stroke="#d8dde1"/>
+    <rect x="404" y="70" width="175" height="300" rx="8" fill="#ffffff" stroke="#d8dde1"/>
+    <rect x="596" y="70" width="184" height="300" rx="8" fill="#ffffff" stroke="#d8dde1"/>
+  </g>
+
+  <!-- Stage 1: casting mould -->
+  <g>
+    <rect x="35" y="140" width="145" height="110" fill="#e2e8e1"/>
+    <path d="M55,230 A55,55 0 0 1 160,230 L160,250 L55,250 Z" fill="#8a8f98"/>
+    <path d="M55,230 A55,55 0 0 1 160,230" fill="none" stroke="#5a6270" stroke-width="3"/>
+    <text x="107" y="120" font-size="13" fill="#1a1d23" text-anchor="middle" font-weight="600">Bước 1</text>
+    <text x="107" y="275" font-size="12" fill="#5a6270" text-anchor="middle">Đổ bê tông trong khuôn thép</text>
+    <text x="107" y="290" font-size="11" fill="#5a6270" text-anchor="middle">Casting in steel mould</text>
+    <text x="107" y="340" font-size="11" fill="#8a8f98" text-anchor="middle">Nhà máy đúc</text>
+    <text x="107" y="353" font-size="11" fill="#8a8f98" text-anchor="middle">Casting yard</text>
+  </g>
+
+  <!-- Stage 2: curing -->
+  <g>
+    <rect x="227" y="140" width="145" height="110" fill="#e2e8e1"/>
+    <path d="M247,230 A55,55 0 0 1 352,230 L352,250 L247,250 Z" fill="#0a5c4a" opacity="0.85"/>
+    <path d="M247,230 A55,55 0 0 1 352,230" fill="none" stroke="#06392e" stroke-width="3"/>
+    <g stroke="#ffffff" stroke-width="2" opacity="0.8">
+      <path d="M280,245 q4,-10 0,-20 q-4,-10 0,-20"/>
+      <path d="M300,245 q4,-10 0,-20 q-4,-10 0,-20"/>
+      <path d="M320,245 q4,-10 0,-20 q-4,-10 0,-20"/>
+    </g>
+    <text x="299" y="120" font-size="13" fill="#1a1d23" text-anchor="middle" font-weight="600">Bước 2</text>
+    <text x="299" y="275" font-size="12" fill="#5a6270" text-anchor="middle">Bảo dưỡng kiểm soát nhiệt/ẩm</text>
+    <text x="299" y="290" font-size="11" fill="#5a6270" text-anchor="middle">Controlled curing</text>
+    <text x="299" y="340" font-size="11" fill="#8a8f98" text-anchor="middle">Kiểm tra chất lượng</text>
+    <text x="299" y="353" font-size="11" fill="#8a8f98" text-anchor="middle">Quality inspection</text>
+  </g>
+
+  <!-- Stage 3: road transport -->
+  <g>
+    <rect x="419" y="140" width="145" height="110" fill="#e2e8e1"/>
+    <rect x="435" y="190" width="90" height="35" rx="4" fill="#5a6270"/>
+    <rect x="500" y="175" width="35" height="50" rx="4" fill="#8a8f98"/>
+    <path d="M510,195 A20,20 0 0 1 550,195 L550,205 L510,205 Z" fill="#0a5c4a"/>
+    <circle cx="455" cy="228" r="9" fill="#1a1d23"/>
+    <circle cx="505" cy="228" r="9" fill="#1a1d23"/>
+    <line x1="435" y1="238" x2="555" y2="238" stroke="#9fb09c" stroke-width="2"/>
+    <text x="491" y="120" font-size="13" fill="#1a1d23" text-anchor="middle" font-weight="600">Bước 3</text>
+    <text x="491" y="275" font-size="12" fill="#5a6270" text-anchor="middle">Vận chuyển đường bộ</text>
+    <text x="491" y="290" font-size="11" fill="#5a6270" text-anchor="middle">Road transport to site</text>
+    <text x="491" y="340" font-size="11" fill="#8a8f98" text-anchor="middle">Đến công trường</text>
+    <text x="491" y="353" font-size="11" fill="#8a8f98" text-anchor="middle">To the construction site</text>
+  </g>
+
+  <!-- Stage 4: shaft lowering + ring assembly -->
+  <g>
+    <rect x="611" y="140" width="154" height="110" fill="#e2e8e1"/>
+    <line x1="640" y1="150" x2="640" y2="205" stroke="#5a6270" stroke-width="3"/>
+    <line x1="640" y1="150" x2="700" y2="150" stroke="#5a6270" stroke-width="3"/>
+    <line x1="640" y1="205" x2="658" y2="190" stroke="#5a6270" stroke-width="2"/>
+    <line x1="640" y1="205" x2="622" y2="190" stroke="#5a6270" stroke-width="2"/>
+    <rect x="622" y="205" width="36" height="12" rx="2" fill="#8a8f98"/>
+    <g stroke="#0a5c4a" stroke-width="3" fill="none">
+      <circle cx="712" cy="222" r="35"/>
+      <circle cx="712" cy="222" r="24"/>
+    </g>
+    <line x1="712" y1="187" x2="712" y2="198" stroke="#0a5c4a" stroke-width="2"/>
+    <line x1="712" y1="246" x2="712" y2="257" stroke="#0a5c4a" stroke-width="2"/>
+    <line x1="677" y1="222" x2="688" y2="222" stroke="#0a5c4a" stroke-width="2"/>
+    <line x1="736" y1="222" x2="747" y2="222" stroke="#0a5c4a" stroke-width="2"/>
+    <text x="688" y="120" font-size="13" fill="#1a1d23" text-anchor="middle" font-weight="600">Bước 4</text>
+    <text x="688" y="275" font-size="12" fill="#5a6270" text-anchor="middle">Hạ giếng đứng &amp; lắp vòng</text>
+    <text x="688" y="290" font-size="11" fill="#5a6270" text-anchor="middle">Shaft lowering &amp; ring erection</text>
+    <text x="688" y="340" font-size="11" fill="#8a8f98" text-anchor="middle">Sau TBM</text>
+    <text x="688" y="353" font-size="11" fill="#8a8f98" text-anchor="middle">Behind the TBM</text>
+  </g>
+
+  <!-- arrows between panels -->
+  <g stroke="#1a1d23" stroke-width="3" marker-end="url(#arrow3)">
+    <line x1="200" y1="195" x2="207" y2="195"/>
+    <line x1="392" y1="195" x2="399" y2="195"/>
+    <line x1="584" y1="195" x2="591" y2="195"/>
+  </g>
+  <defs>
+    <marker id="arrow3" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1a1d23"/>
+    </marker>
+  </defs>
+
+  <text x="400" y="35" font-size="15" fill="#1a1d23" text-anchor="middle" font-weight="600">
+    Sản xuất &amp; vận chuyển đốt hầm đúc sẵn / Precast tunnel segment production &amp; transport
+  </text>
+  <text x="400" y="400" font-size="12" fill="#8a8f98" text-anchor="middle">
+    Minh hoạ quy trình tổng quát, không mô tả một dự án cụ thể / General schematic, not a specific real project
+  </text>
+</svg>
