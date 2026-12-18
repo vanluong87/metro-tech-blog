@@ -126,7 +126,7 @@ File này điều phối agent tự động viết bài hàng ngày (xem `.claud
 - [x] Thiết kế & bảo trì hệ thống thang cuốn, thang máy trong ga metro — Nga (Saint Petersburg) — `thang-cuon-thang-may-saint-petersburg`
 - [x] Mô phỏng lưu lượng hành khách & quản lý đám đông giờ cao điểm trong ga metro — Nhật Bản (Osaka) — `mo-phong-luu-luong-osaka`
 - [x] Sản xuất & vận chuyển đốt hầm bê tông đúc sẵn (precast tunnel segments) — Ý (Milan) — `doan-ham-duc-san-milan`
-- [ ] An ninh mạng (cybersecurity) cho hệ thống SCADA & tín hiệu điều khiển tàu metro — Hàn Quốc (Daegu) — `an-ninh-mang-scada-daegu`
+- [x] An ninh mạng (cybersecurity) cho hệ thống SCADA & tín hiệu điều khiển tàu metro — Hàn Quốc (Daegu) — `an-ninh-mang-scada-daegu`
 - [ ] Truyền thông cộng đồng & quản lý tác động xã hội trong thi công metro đô thị — Canada (Montreal) — `truyen-thong-cong-dong-montreal`
 - [ ] Ứng phó sự cố ngập nước khẩn cấp & hệ thống kiểm soát lũ trong hầm đang vận hành — Hà Lan (Rotterdam) — `ung-pho-ngap-nuoc-ham-rotterdam`
 - [ ] Tích hợp hệ thống metro với mạng đường sắt quốc gia liên vùng (regional/intercity rail interchange) — Đức (Berlin) — `tich-hop-duong-sat-lien-vung-berlin`
