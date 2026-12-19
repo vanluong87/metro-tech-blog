@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <rect width="800" height="450" fill="#f3f5f4"/>
+
+  <!-- ground -->
+  <rect x="0" y="340" width="800" height="110" fill="#dfe6de"/>
+  <line x1="0" y1="340" x2="800" y2="340" stroke="#9fb09c" stroke-width="2"/>
+
+  <!-- residential buildings left -->
+  <g>
+    <rect x="30" y="230" width="70" height="110" fill="#ffffff" stroke="#8a8f98" stroke-width="1.5"/>
+    <rect x="42" y="245" width="16" height="16" fill="#d8dde1"/>
+    <rect x="72" y="245" width="16" height="16" fill="#d8dde1"/>
+    <rect x="42" y="275" width="16" height="16" fill="#d8dde1"/>
+    <rect x="72" y="275" width="16" height="16" fill="#d8dde1"/>
+    <text x="65" y="355" font-size="11" fill="#5a6270" text-anchor="middle">khu dân cư</text>
+    <text x="65" y="368" font-size="11" fill="#5a6270" text-anchor="middle">residents</text>
+  </g>
+
+  <!-- shops right -->
+  <g>
+    <rect x="700" y="250" width="70" height="90" fill="#ffffff" stroke="#8a8f98" stroke-width="1.5"/>
+    <rect x="708" y="300" width="22" height="40" fill="#d8dde1"/>
+    <rect x="740" y="300" width="22" height="40" fill="#d8dde1"/>
+    <text x="735" y="355" font-size="11" fill="#5a6270" text-anchor="middle">cửa hàng</text>
+    <text x="735" y="368" font-size="11" fill="#5a6270" text-anchor="middle">shops</text>
+  </g>
+
+  <!-- construction site boundary with hoarding -->
+  <rect x="280" y="230" width="240" height="110" fill="#e2e8e1" stroke="#8a8f98" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="400" y="222" font-size="12" fill="#5a6270" text-anchor="middle">công trường / construction site</text>
+  <rect x="300" y="250" width="200" height="60" fill="#c9bfa0" stroke="#8a8f98" stroke-width="1.5"/>
+  <text x="400" y="285" font-size="12" fill="#5a6270" text-anchor="middle">hố đào / excavation</text>
+
+  <!-- notice board on hoarding -->
+  <rect x="300" y="228" width="46" height="26" rx="2" fill="#ffffff" stroke="#8a8f98"/>
+  <text x="323" y="243" font-size="8.5" fill="#1a1d23" text-anchor="middle" font-weight="600">THÔNG BÁO</text>
+  <text x="323" y="251" font-size="7.5" fill="#5a6270" text-anchor="middle">notice</text>
+
+  <!-- liaison office -->
+  <g>
+    <rect x="355" y="110" width="150" height="70" rx="6" fill="#ffffff" stroke="#8a8f98" stroke-width="1.5"/>
+    <circle cx="378" cy="138" r="12" fill="#0a5c4a"/>
+    <text x="378" y="142" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">i</text>
+    <text x="430" y="135" font-size="11.5" fill="#1a1d23" text-anchor="middle" font-weight="600">Văn phòng liên lạc</text>
+    <text x="430" y="149" font-size="10.5" fill="#5a6270" text-anchor="middle">Community liaison</text>
+    <text x="430" y="163" font-size="10.5" fill="#5a6270" text-anchor="middle">office</text>
+  </g>
+
+  <!-- hotline icon left of liaison office -->
+  <g>
+    <rect x="120" y="110" width="140" height="70" rx="6" fill="#ffffff" stroke="#8a8f98" stroke-width="1.5"/>
+    <circle cx="145" cy="138" r="12" fill="#0a5c4a"/>
+    <text x="145" y="142" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">☎</text>
+    <text x="196" y="135" font-size="11.5" fill="#1a1d23" text-anchor="middle" font-weight="600">Đường dây nóng</text>
+    <text x="196" y="149" font-size="10.5" fill="#5a6270" text-anchor="middle">Hotline &amp;</text>
+    <text x="196" y="163" font-size="10.5" fill="#5a6270" text-anchor="middle">feedback</text>
+  </g>
+
+  <!-- community meeting icon right of liaison office -->
+  <g>
+    <rect x="535" y="110" width="150" height="70" rx="6" fill="#ffffff" stroke="#8a8f98" stroke-width="1.5"/>
+    <circle cx="558" cy="138" r="12" fill="#0a5c4a"/>
+    <text x="558" y="142" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600">⚇</text>
+    <text x="612" y="135" font-size="11.5" fill="#1a1d23" text-anchor="middle" font-weight="600">Họp cộng đồng</text>
+    <text x="612" y="149" font-size="10.5" fill="#5a6270" text-anchor="middle">Resident &amp;</text>
+    <text x="612" y="163" font-size="10.5" fill="#5a6270" text-anchor="middle">business meetings</text>
+  </g>
+
+  <!-- two-way arrows connecting site to the three channels -->
+  <path d="M340,228 Q300,200 260,180" fill="none" stroke="#0a5c4a" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrowA)" marker-start="url(#arrowA2)"/>
+  <path d="M400,228 L400,180" fill="none" stroke="#0a5c4a" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrowA)" marker-start="url(#arrowA2)"/>
+  <path d="M460,228 Q520,200 560,180" fill="none" stroke="#0a5c4a" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrowA)" marker-start="url(#arrowA2)"/>
+
+  <defs>
+    <marker id="arrowA" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0a5c4a"/>
+    </marker>
+    <marker id="arrowA2" markerWidth="10" markerHeight="10" refX="2" refY="5" orient="auto">
+      <path d="M10,0 L0,5 L10,10 z" fill="#0a5c4a"/>
+    </marker>
+  </defs>
+
+  <text x="400" y="30" font-size="15" fill="#1a1d23" text-anchor="middle" font-weight="600">
+    Truyền thông cộng đồng khi thi công metro / Community communication in metro construction
+  </text>
+  <text x="400" y="400" font-size="12" fill="#5a6270" text-anchor="middle">
+    Thông tin hai chiều: thông báo trước — tiếp nhận phản hồi — xử lý kịp thời
+  </text>
+  <text x="400" y="417" font-size="11" fill="#8a8f98" text-anchor="middle">
+    Two-way information: advance notice — feedback intake — timely response
+  </text>
+</svg>
