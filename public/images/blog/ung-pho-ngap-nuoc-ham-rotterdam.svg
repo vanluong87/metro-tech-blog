@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <rect width="800" height="450" fill="#f3f5f4"/>
+
+  <!-- ground layers -->
+  <rect x="0" y="0" width="800" height="90" fill="#e7ebe6"/>
+  <rect x="0" y="90" width="800" height="280" fill="#dfe6de"/>
+  <rect x="0" y="370" width="800" height="80" fill="#d3ddd2"/>
+
+  <!-- ground surface hatch -->
+  <line x1="0" y1="90" x2="800" y2="90" stroke="#9fb09c" stroke-width="2"/>
+  <g stroke="#9fb09c" stroke-width="2">
+    <line x1="30" y1="90" x2="20" y2="76"/>
+    <line x1="70" y1="90" x2="60" y2="76"/>
+    <line x1="730" y1="90" x2="720" y2="76"/>
+    <line x1="770" y1="90" x2="760" y2="76"/>
+  </g>
+
+  <!-- rising flood water above ground (river/tide) -->
+  <path d="M500,90 q10,-14 20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0"
+        fill="none" stroke="#3d7ec9" stroke-width="2.5"/>
+  <rect x="500" y="93" width="220" height="24" fill="#7fa8d9" opacity="0.55"/>
+  <text x="610" y="70" font-size="12" fill="#2a5a8c" text-anchor="middle">mực nước lũ / sông dâng · flood / river level</text>
+
+  <!-- tunnel box -->
+  <rect x="30" y="150" width="740" height="140" rx="6" fill="#e9edea" stroke="#8a8f98" stroke-width="1.5"/>
+  <text x="60" y="140" font-size="13" fill="#1a1d23" font-weight="600">Hầm metro đang vận hành / Operating metro tunnel</text>
+
+  <!-- rail line inside tunnel -->
+  <line x1="50" y1="260" x2="750" y2="260" stroke="#8a8f98" stroke-width="3"/>
+
+  <!-- Section A: normal, no threat -->
+  <rect x="50" y="170" width="150" height="70" rx="4" fill="#ffffff" stroke="#d8dde1"/>
+  <text x="125" y="195" font-size="12" fill="#5a6270" text-anchor="middle">Đoạn an toàn</text>
+  <text x="125" y="210" font-size="11" fill="#5a6270" text-anchor="middle">Unaffected section</text>
+
+  <!-- Watertight bulkhead door (closed) isolating flooded section -->
+  <rect x="330" y="160" width="14" height="130" fill="#0a5c4a"/>
+  <rect x="330" y="160" width="14" height="130" fill="none" stroke="#06392e" stroke-width="1.5"/>
+  <text x="337" y="150" font-size="11" fill="#0a5c4a" text-anchor="middle" font-weight="600">Cửa chống nước</text>
+  <text x="337" y="310" font-size="10.5" fill="#0a5c4a" text-anchor="middle">Watertight door</text>
+
+  <!-- Flood gate at portal (tunnel entrance near river) -->
+  <g>
+    <rect x="480" y="150" width="18" height="140" fill="#5a6270"/>
+    <rect x="480" y="150" width="18" height="140" fill="none" stroke="#3a3f47" stroke-width="1.5"/>
+    <text x="489" y="140" font-size="11" fill="#1a1d23" text-anchor="middle" font-weight="600">Cửa chắn lũ</text>
+    <text x="489" y="310" font-size="10.5" fill="#1a1d23" text-anchor="middle">Flood gate</text>
+  </g>
+
+  <!-- Flooded section with rising water -->
+  <rect x="498" y="245" width="222" height="45" fill="#7fa8d9" opacity="0.65"/>
+  <path d="M498,245 q8,-8 16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0"
+        fill="none" stroke="#3d7ec9" stroke-width="2"/>
+  <text x="610" y="235" font-size="11" fill="#2a5a8c" text-anchor="middle">nước xâm nhập / water ingress</text>
+
+  <!-- water level sensor -->
+  <circle cx="560" cy="255" r="6" fill="#e6c84a" stroke="#1a1d23" stroke-width="1.5"/>
+  <line x1="560" y1="249" x2="560" y2="220" stroke="#1a1d23" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <text x="560" y="213" font-size="10.5" fill="#1a1d23" text-anchor="middle">cảm biến</text>
+
+  <!-- sump pit + pumps at the low point -->
+  <rect x="660" y="280" width="60" height="55" fill="#ffffff" stroke="#5a6270" stroke-width="1.5"/>
+  <text x="690" y="300" font-size="10" fill="#5a6270" text-anchor="middle">hố bơm</text>
+  <text x="690" y="312" font-size="9.5" fill="#5a6270" text-anchor="middle">sump pit</text>
+  <circle cx="678" cy="323" r="7" fill="#0a5c4a"/>
+  <circle cx="702" cy="323" r="7" fill="#0a5c4a"/>
+  <text x="690" y="348" font-size="10" fill="#1a1d23" text-anchor="middle">bơm duty/standby</text>
+
+  <!-- discharge arrow pumping water out and up -->
+  <line x1="690" y1="280" x2="690" y2="130" stroke="#0a5c4a" stroke-width="3" marker-end="url(#arrowUp)"/>
+  <text x="705" y="160" font-size="10.5" fill="#0a5c4a">xả ra ngoài</text>
+  <text x="705" y="173" font-size="10" fill="#0a5c4a">discharge</text>
+
+  <defs>
+    <marker id="arrowUp" markerWidth="10" markerHeight="10" refX="5" refY="8" orient="auto">
+      <path d="M0,10 L5,0 L10,10 z" fill="#0a5c4a"/>
+    </marker>
+  </defs>
+
+  <text x="400" y="35" font-size="15" fill="#1a1d23" text-anchor="middle" font-weight="600">
+    Kiểm soát lũ trong hầm metro đang vận hành / Flood control in an operating metro tunnel
+  </text>
+  <text x="400" y="55" font-size="12" fill="#5a6270" text-anchor="middle">
+    Cửa chắn lũ · cửa chống nước phân đoạn · bơm chống ngập / Flood gate · sectional bulkhead · flood pumps
+  </text>
+</svg>

@@ -128,7 +128,7 @@ File này điều phối agent tự động viết bài hàng ngày (xem `.claud
 - [x] Sản xuất & vận chuyển đốt hầm bê tông đúc sẵn (precast tunnel segments) — Ý (Milan) — `doan-ham-duc-san-milan`
 - [x] An ninh mạng (cybersecurity) cho hệ thống SCADA & tín hiệu điều khiển tàu metro — Hàn Quốc (Daegu) — `an-ninh-mang-scada-daegu`
 - [x] Truyền thông cộng đồng & quản lý tác động xã hội trong thi công metro đô thị — Canada (Montreal) — `truyen-thong-cong-dong-montreal`
-- [ ] Ứng phó sự cố ngập nước khẩn cấp & hệ thống kiểm soát lũ trong hầm đang vận hành — Hà Lan (Rotterdam) — `ung-pho-ngap-nuoc-ham-rotterdam`
+- [x] Ứng phó sự cố ngập nước khẩn cấp & hệ thống kiểm soát lũ trong hầm đang vận hành — Hà Lan (Rotterdam) — `ung-pho-ngap-nuoc-ham-rotterdam`
 - [ ] Tích hợp hệ thống metro với mạng đường sắt quốc gia liên vùng (regional/intercity rail interchange) — Đức (Berlin) — `tich-hop-duong-sat-lien-vung-berlin`
 - [ ] Logistics thi công trong không gian đô thị chật hẹp (xử lý đất thải, tập kết vật tư) — Pháp (Lyon) — `logistics-thi-cong-lyon`
 - [ ] Đánh giá tuổi thọ công trình & lập kế hoạch thay thế thiết bị theo chu kỳ (life-cycle asset management) — Vương quốc Anh (Glasgow) — `chu-ky-thay-the-thiet-bi-glasgow`
