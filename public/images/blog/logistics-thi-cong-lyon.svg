@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <rect width="800" height="450" fill="#f3f5f4"/>
+
+  <!-- street / city block background -->
+  <rect x="0" y="60" width="800" height="330" fill="#ffffff" stroke="#d8dde1"/>
+
+  <!-- narrow street grid around the site -->
+  <rect x="0" y="60" width="800" height="36" fill="#e2e4e6"/>
+  <line x1="0" y1="78" x2="800" y2="78" stroke="#ffffff" stroke-width="2" stroke-dasharray="14 10"/>
+  <text x="20" y="54" font-size="12" fill="#5a6270">phố chính / main street</text>
+
+  <rect x="70" y="96" width="30" height="294" fill="#e2e4e6"/>
+  <line x1="85" y1="96" x2="85" y2="390" stroke="#ffffff" stroke-width="2" stroke-dasharray="14 10"/>
+
+  <!-- buildings surrounding the tight site -->
+  <g fill="#d8dde1" stroke="#c3c9cd">
+    <rect x="110" y="110" width="110" height="80"/>
+    <rect x="110" y="300" width="110" height="80"/>
+    <rect x="560" y="110" width="110" height="80"/>
+    <rect x="560" y="300" width="110" height="80"/>
+    <rect x="300" y="340" width="230" height="40"/>
+  </g>
+  <text x="165" y="155" font-size="11" fill="#5a6270" text-anchor="middle">nhà phố</text>
+  <text x="615" y="155" font-size="11" fill="#5a6270" text-anchor="middle">nhà phố</text>
+
+  <!-- micro construction site (minimal footprint) -->
+  <g>
+    <rect x="260" y="130" width="280" height="170" rx="4" fill="#fdf6e3" stroke="#e6c84a" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="400" y="122" font-size="12" fill="#8a7420" text-anchor="middle" font-weight="600">công trường thu nhỏ / micro site</text>
+
+    <!-- shaft opening -->
+    <circle cx="400" cy="215" r="48" fill="#5a6270"/>
+    <circle cx="400" cy="215" r="34" fill="#3a3f47"/>
+    <text x="400" y="211" font-size="11" fill="#ffffff" text-anchor="middle">giếng thi công</text>
+    <text x="400" y="224" font-size="10" fill="#d8dde1" text-anchor="middle">shaft</text>
+
+    <!-- crane -->
+    <line x1="470" y1="300" x2="470" y2="150" stroke="#0a5c4a" stroke-width="5"/>
+    <line x1="470" y1="152" x2="340" y2="170" stroke="#0a5c4a" stroke-width="4"/>
+    <circle cx="470" cy="150" r="5" fill="#0a5c4a"/>
+    <text x="490" y="175" font-size="10" fill="#0a5c4a" font-weight="600">cần trục</text>
+    <text x="490" y="187" font-size="9" fill="#0a5c4a">crane</text>
+  </g>
+
+  <!-- scheduled trucks entering/leaving at fixed time windows -->
+  <g>
+    <rect x="130" y="195" width="34" height="20" rx="2" fill="#8a8f98"/>
+    <circle cx="138" cy="217" r="4" fill="#3a3f47"/>
+    <circle cx="156" cy="217" r="4" fill="#3a3f47"/>
+    <path d="M165,200 L130,230" stroke="#1a1d23" stroke-width="2" marker-end="url(#arrowL)" fill="none" transform="translate(0,0)"/>
+  </g>
+  <line x1="222" y1="215" x2="258" y2="215" stroke="#1a1d23" stroke-width="2.5" marker-end="url(#arrowL)"/>
+  <text x="240" y="205" font-size="9" fill="#1a1d23" text-anchor="middle">khung giờ</text>
+  <text x="240" y="238" font-size="9" fill="#1a1d23" text-anchor="middle">off-peak</text>
+
+  <line x1="542" y1="215" x2="578" y2="215" stroke="#1a1d23" stroke-width="2.5" marker-end="url(#arrowL)"/>
+  <rect x="600" y="205" width="34" height="20" rx="2" fill="#8a8f98"/>
+  <circle cx="608" cy="227" r="4" fill="#3a3f47"/>
+  <circle cx="626" cy="227" r="4" fill="#3a3f47"/>
+  <text x="617" y="245" font-size="9" fill="#5a6270" text-anchor="middle">đất thải ra</text>
+  <text x="617" y="257" font-size="9" fill="#5a6270" text-anchor="middle">spoil out</text>
+
+  <defs>
+    <marker id="arrowL" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#1a1d23"/>
+    </marker>
+  </defs>
+
+  <!-- satellite logistics hub, off to the side, connected by a route -->
+  <g>
+    <rect x="20" y="300" width="140" height="80" rx="6" fill="#eef2f0" stroke="#9fb09c" stroke-width="1.5"/>
+    <text x="90" y="325" font-size="11" fill="#0a5c4a" text-anchor="middle" font-weight="600">bãi trung chuyển</text>
+    <text x="90" y="339" font-size="10" fill="#0a5c4a" text-anchor="middle">satellite hub</text>
+    <rect x="35" y="350" width="26" height="16" fill="#0a5c4a"/>
+    <rect x="68" y="350" width="26" height="16" fill="#0a5c4a"/>
+    <rect x="101" y="350" width="26" height="16" fill="#0a5c4a"/>
+    <text x="90" y="372" font-size="8" fill="#5a6270" text-anchor="middle">vật tư theo lô nhỏ / small batches</text>
+  </g>
+  <path d="M160,335 C210,335 230,260 258,230" stroke="#9fb09c" stroke-width="2.5" stroke-dasharray="8 6" fill="none" marker-end="url(#arrowL)"/>
+
+  <text x="400" y="30" font-size="16" fill="#1a1d23" text-anchor="middle" font-weight="600">
+    Logistics thi công trong không gian đô thị chật hẹp
+  </text>
+  <text x="400" y="48" font-size="12" fill="#5a6270" text-anchor="middle">
+    Metro construction logistics in a tight urban space
+  </text>
+
+  <text x="400" y="410" font-size="10" fill="#8a8f98" text-anchor="middle">
+    Công trường thu nhỏ · vận chuyển đúng giờ · bãi trung chuyển vệ tinh / Micro site · scheduled transport · satellite staging
+  </text>
+</svg>
