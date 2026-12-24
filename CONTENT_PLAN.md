@@ -132,4 +132,4 @@ File này điều phối agent tự động viết bài hàng ngày (xem `.claud
 - [x] Tích hợp hệ thống metro với mạng đường sắt quốc gia liên vùng (regional/intercity rail interchange) — Đức (Berlin) — `tich-hop-duong-sat-lien-vung-berlin`
 - [x] Logistics thi công trong không gian đô thị chật hẹp (xử lý đất thải, tập kết vật tư) — Pháp (Lyon) — `logistics-thi-cong-lyon`
 - [x] Đánh giá tuổi thọ công trình & lập kế hoạch thay thế thiết bị theo chu kỳ (life-cycle asset management) — Vương quốc Anh (Glasgow) — `chu-ky-thay-the-thiet-bi-glasgow`
-- [ ] Mở rộng giao thông công cộng kết hợp chuyển đổi hạ tầng đường sắt cũ (urban rail conversion) — Nigeria (Lagos) — `chuyen-doi-ha-tang-lagos`
+- [x] Mở rộng giao thông công cộng kết hợp chuyển đổi hạ tầng đường sắt cũ (urban rail conversion) — Nigeria (Lagos) — `chuyen-doi-ha-tang-lagos`

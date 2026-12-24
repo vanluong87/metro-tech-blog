@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <rect width="800" height="450" fill="#f3f5f4"/>
+
+  <!-- two panel backgrounds -->
+  <rect x="25" y="65" width="345" height="320" rx="8" fill="#ffffff" stroke="#d8dde1"/>
+  <rect x="430" y="65" width="345" height="320" rx="8" fill="#ffffff" stroke="#d8dde1"/>
+
+  <!-- panel titles -->
+  <text x="197" y="95" font-size="15" fill="#1a1d23" text-anchor="middle" font-weight="600">Trước / Before</text>
+  <text x="602" y="95" font-size="15" fill="#1a1d23" text-anchor="middle" font-weight="600">Sau / After</text>
+
+  <!-- BEFORE panel: ground + old freight corridor -->
+  <g>
+    <rect x="40" y="110" width="315" height="260" fill="#eef1ee"/>
+    <!-- encroaching structures along corridor -->
+    <rect x="55" y="150" width="35" height="30" fill="#8a8f98"/>
+    <rect x="100" y="155" width="28" height="25" fill="#8a8f98"/>
+    <rect x="270" y="150" width="32" height="30" fill="#8a8f98"/>
+    <rect x="310" y="158" width="30" height="22" fill="#8a8f98"/>
+    <text x="197" y="200" font-size="11" fill="#5a6270" text-anchor="middle">nhà lấn chiếm / encroachment</text>
+
+    <!-- old worn track -->
+    <line x1="55" y1="250" x2="340" y2="250" stroke="#8a8f98" stroke-width="4"/>
+    <g stroke="#8a8f98" stroke-width="3">
+      <line x1="65" y1="238" x2="65" y2="262"/>
+      <line x1="95" y1="238" x2="95" y2="262"/>
+      <line x1="125" y1="238" x2="125" y2="262"/>
+      <line x1="155" y1="238" x2="155" y2="262"/>
+      <line x1="185" y1="238" x2="185" y2="262"/>
+      <line x1="215" y1="238" x2="215" y2="262"/>
+      <line x1="245" y1="238" x2="245" y2="262"/>
+      <line x1="275" y1="238" x2="275" y2="262"/>
+      <line x1="305" y1="238" x2="305" y2="262"/>
+      <line x1="330" y1="238" x2="330" y2="262"/>
+    </g>
+    <text x="197" y="285" font-size="11" fill="#5a6270" text-anchor="middle">ray cũ, nền xuống cấp / old worn track</text>
+
+    <!-- unguarded level crossing -->
+    <rect x="160" y="300" width="30" height="55" fill="#d8dde1"/>
+    <line x1="175" y1="300" x2="175" y2="250" stroke="#8a8f98" stroke-width="3" stroke-dasharray="4 4"/>
+    <text x="197" y="372" font-size="11" fill="#5a6270" text-anchor="middle">giao cắt đồng mức không rào / unguarded crossing</text>
+  </g>
+
+  <!-- arrow between panels -->
+  <line x1="378" y1="225" x2="420" y2="225" stroke="#1a1d23" stroke-width="4" marker-end="url(#arrowc)"/>
+  <defs>
+    <marker id="arrowc" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1a1d23"/>
+    </marker>
+  </defs>
+
+  <!-- AFTER panel: upgraded urban rail corridor -->
+  <g>
+    <rect x="445" y="110" width="315" height="260" fill="#eef1ee"/>
+
+    <!-- rebuilt station platform -->
+    <rect x="460" y="145" width="90" height="18" fill="#0a5c4a"/>
+    <text x="505" y="138" font-size="11" fill="#1a1d23" text-anchor="middle">ga mới / new station</text>
+
+    <!-- rehabilitated double track -->
+    <line x1="460" y1="250" x2="745" y2="250" stroke="#0a5c4a" stroke-width="4"/>
+    <line x1="460" y1="264" x2="745" y2="264" stroke="#0a5c4a" stroke-width="4"/>
+    <g stroke="#0a5c4a" stroke-width="2.5">
+      <line x1="470" y1="238" x2="470" y2="276"/>
+      <line x1="500" y1="238" x2="500" y2="276"/>
+      <line x1="530" y1="238" x2="530" y2="276"/>
+      <line x1="560" y1="238" x2="560" y2="276"/>
+      <line x1="590" y1="238" x2="590" y2="276"/>
+      <line x1="620" y1="238" x2="620" y2="276"/>
+      <line x1="650" y1="238" x2="650" y2="276"/>
+      <line x1="680" y1="238" x2="680" y2="276"/>
+      <line x1="710" y1="238" x2="710" y2="276"/>
+      <line x1="735" y1="238" x2="735" y2="276"/>
+    </g>
+    <text x="602" y="295" font-size="11" fill="#5a6270" text-anchor="middle">đường ray gia cố, tín hiệu mới / upgraded track &amp; signaling</text>
+
+    <!-- level crossing with barrier -->
+    <rect x="565" y="305" width="30" height="55" fill="#d8dde1"/>
+    <line x1="568" y1="312" x2="595" y2="312" stroke="#e6c84a" stroke-width="5"/>
+    <circle cx="568" cy="312" r="3" fill="#b23b3b"/>
+    <text x="602" y="378" font-size="11" fill="#5a6270" text-anchor="middle">rào chắn tự động / automatic barrier</text>
+  </g>
+
+  <text x="400" y="420" font-size="14" fill="#1a1d23" text-anchor="middle" font-weight="600">
+    Chuyển đổi hành lang đường sắt cũ thành tuyến vận tải đô thị / Converting legacy rail into urban transit
+  </text>
+</svg>
