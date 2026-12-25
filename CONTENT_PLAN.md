@@ -27,6 +27,7 @@ File này điều phối agent tự động viết bài hàng ngày (xem `.claud
 - [x] Hệ thống PCCC & thoát hiểm khẩn cấp trong ga ngầm — Singapore — `pccc-ga-ngam-singapore`
 - [x] Sản xuất & vận chuyển đoàn tàu (rolling stock) — Đức (Siemens) — `doan-tau-duc`
 - [x] Mô hình hợp tác công-tư (PPP) trong tài trợ dự án metro — Brazil (São Paulo) — `ppp-tai-tro-sao-paulo`
+- [x] Thiết kế hầm metro vượt đứt gãy địa chất hoạt động (active fault crossing) — Thổ Nhĩ Kỳ (Izmir) — `vuot-dut-gay-izmir`
 
 ## Hàng chờ — Giai đoạn khởi tạo & chuẩn bị dự án
 
@@ -133,3 +134,20 @@ File này điều phối agent tự động viết bài hàng ngày (xem `.claud
 - [x] Logistics thi công trong không gian đô thị chật hẹp (xử lý đất thải, tập kết vật tư) — Pháp (Lyon) — `logistics-thi-cong-lyon`
 - [x] Đánh giá tuổi thọ công trình & lập kế hoạch thay thế thiết bị theo chu kỳ (life-cycle asset management) — Vương quốc Anh (Glasgow) — `chu-ky-thay-the-thiet-bi-glasgow`
 - [x] Mở rộng giao thông công cộng kết hợp chuyển đổi hạ tầng đường sắt cũ (urban rail conversion) — Nigeria (Lagos) — `chuyen-doi-ha-tang-lagos`
+
+## Hàng chờ — Bổ sung (lô 7)
+
+- [ ] Ứng dụng trí tuệ nhân tạo (AI) trong bảo trì dự báo đoàn tàu metro — Hàn Quốc (Incheon) — `ai-bao-tri-du-bao-incheon`
+- [ ] Thiết kế quảng trường & lối vào ga metro trên mặt đất (station entrance/plaza design) — Ý (Naples) — `quang-truong-ga-naples`
+- [ ] Vé điện tử liên thông đa phương thức MaaS (Mobility as a Service) cho hệ thống metro — Vương quốc Anh (Newcastle) — `maas-ve-dien-tu-newcastle`
+- [ ] Thi công hầm vượt sông bằng TBM đường kính lớn (large-diameter river-crossing TBM) — Hoa Kỳ (Washington D.C.) — `tbm-duong-kinh-lon-washington`
+- [ ] Ứng dụng năng lượng tái tạo & tiết kiệm năng lượng cho hệ thống metro — Canada (Vancouver) — `nang-luong-tai-tao-vancouver`
+- [ ] Kiểm soát tiếng ồn & cách âm trong toa tàu metro (train interior acoustics) — Nga (Novosibirsk) — `cach-am-toa-tau-novosibirsk`
+- [ ] Quản lý cấp phép & phê duyệt pháp lý liên ngành cho dự án metro — Brazil (Rio de Janeiro) — `cap-phep-phap-ly-rio-de-janeiro`
+- [ ] Kiểm soát lún sụt nền đất do khai thác nước ngầm quá mức khi thi công metro — Trung Quốc (Thành Đô) — `lun-sut-dat-chengdu`
+- [ ] Hệ thống quản lý tòa nhà ga tích hợp tiết kiệm năng lượng (BMS) — Hy Lạp (Thessaloniki) — `bms-ga-thessaloniki`
+- [ ] Đào tạo chuyển giao vận hành cho dự án metro vốn ODA/vay quốc tế — Ấn Độ (Mumbai) — `chuyen-giao-oda-mumbai`
+- [ ] Thi công hầm metro gần hạ tầng ngầm hiện hữu dày đặc (utility-dense proximity tunneling) — Bồ Đào Nha (Porto) — `ha-tang-ngam-day-dac-porto`
+- [ ] Tích hợp metro với khu cảng biển & công nghiệp (port-industrial zone integration) — Ukraine (Kharkiv) — `ket-noi-cang-cong-nghiep-kharkiv`
+- [ ] Kiến trúc ga ngầm sâu kiểu Liên Xô (deep-level Soviet-style metro station architecture) — Triều Tiên (Bình Nhưỡng) — `kien-truc-ga-sau-pyongyang`
+- [ ] Thi công ga metro kết hợp trung tâm thương mại ngầm (underground retail integration) — Tây Ban Nha (Valencia) — `trung-tam-thuong-mai-ngam-valencia`
