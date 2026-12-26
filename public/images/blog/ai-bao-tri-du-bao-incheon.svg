@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <rect width="800" height="450" fill="#f3f5f4"/>
+
+  <!-- three-stage sequence panels -->
+  <rect x="20" y="70" width="230" height="330" rx="8" fill="#ffffff" stroke="#d8dde1"/>
+  <rect x="285" y="70" width="230" height="330" rx="8" fill="#ffffff" stroke="#d8dde1"/>
+  <rect x="550" y="70" width="230" height="330" rx="8" fill="#ffffff" stroke="#d8dde1"/>
+
+  <!-- Stage 1: train with onboard sensors -->
+  <g>
+    <rect x="45" y="190" width="160" height="60" rx="14" fill="#8a8f98"/>
+    <rect x="55" y="198" width="36" height="24" rx="3" fill="#eafff6"/>
+    <rect x="97" y="198" width="36" height="24" rx="3" fill="#eafff6"/>
+    <rect x="139" y="198" width="36" height="24" rx="3" fill="#eafff6"/>
+    <circle cx="75" cy="252" r="10" fill="#3a3f47"/>
+    <circle cx="175" cy="252" r="10" fill="#3a3f47"/>
+    <!-- sensor markers -->
+    <circle cx="60" cy="188" r="5" fill="#0a5c4a"/>
+    <circle cx="125" cy="186" r="5" fill="#0a5c4a"/>
+    <circle cx="190" cy="188" r="5" fill="#0a5c4a"/>
+    <circle cx="75" cy="252" r="5" fill="#0a5c4a"/>
+    <circle cx="175" cy="252" r="5" fill="#0a5c4a"/>
+    <!-- signal pulses from sensors -->
+    <g stroke="#0a5c4a" stroke-width="1.5" fill="none" opacity="0.6">
+      <path d="M60,178 q3,-8 0,-16"/>
+      <path d="M125,176 q3,-8 0,-16"/>
+      <path d="M190,178 q3,-8 0,-16"/>
+    </g>
+    <text x="135" y="120" font-size="13" fill="#1a1d23" text-anchor="middle" font-weight="600">Bước 1</text>
+    <text x="135" y="297" font-size="12" fill="#5a6270" text-anchor="middle">Cảm biến trên tàu thu thập dữ liệu</text>
+    <text x="135" y="313" font-size="12" fill="#5a6270" text-anchor="middle">Onboard sensors collect data</text>
+    <text x="135" y="335" font-size="11" fill="#8a8f98" text-anchor="middle">rung · nhiệt độ · dòng điện / bogie</text>
+  </g>
+
+  <!-- Stage 2: AI / cloud analysis -->
+  <g>
+    <rect x="335" y="170" width="130" height="95" rx="10" fill="#0a5c4a"/>
+    <text x="400" y="207" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="600">AI</text>
+    <text x="400" y="226" font-size="11" fill="#eafff6" text-anchor="middle">Mô hình học máy</text>
+    <text x="400" y="240" font-size="10" fill="#eafff6" text-anchor="middle">Machine learning</text>
+    <!-- simple trend line inside -->
+    <polyline points="350,250 365,248 378,252 392,244 406,247 420,238 435,243 450,236"
+              fill="none" stroke="#eafff6" stroke-width="2"/>
+    <!-- data stream arrow into box -->
+    <line x1="300" y1="215" x2="332" y2="215" stroke="#8a8f98" stroke-width="2" marker-end="url(#arrow3)"/>
+    <text x="400" y="120" font-size="13" fill="#1a1d23" text-anchor="middle" font-weight="600">Bước 2</text>
+    <text x="400" y="297" font-size="12" fill="#5a6270" text-anchor="middle">Phân tích mẫu hình bất thường</text>
+    <text x="400" y="313" font-size="12" fill="#5a6270" text-anchor="middle">Analyze for anomaly patterns</text>
+    <text x="400" y="335" font-size="11" fill="#8a8f98" text-anchor="middle">so sánh dữ liệu lịch sử &amp; thời gian thực</text>
+  </g>
+
+  <!-- Stage 3: maintenance alert -->
+  <g>
+    <rect x="605" y="180" width="120" height="100" rx="8" fill="#e2e8e1" stroke="#8a8f98"/>
+    <!-- alert triangle -->
+    <path d="M665,195 L690,235 L640,235 Z" fill="#ffffff" stroke="#0a5c4a" stroke-width="2.5"/>
+    <text x="665" y="226" font-size="18" fill="#0a5c4a" text-anchor="middle" font-weight="700">!</text>
+    <!-- wrench icon simplified -->
+    <circle cx="645" cy="258" r="7" fill="none" stroke="#5a6270" stroke-width="2.5"/>
+    <line x1="650" y1="263" x2="668" y2="281" stroke="#5a6270" stroke-width="3" stroke-linecap="round"/>
+    <!-- calendar mark -->
+    <rect x="680" y="252" width="26" height="22" rx="2" fill="#ffffff" stroke="#5a6270" stroke-width="1.5"/>
+    <line x1="680" y1="259" x2="706" y2="259" stroke="#5a6270" stroke-width="1.5"/>
+    <text x="665" y="120" font-size="13" fill="#1a1d23" text-anchor="middle" font-weight="600">Bước 3</text>
+    <text x="665" y="313" font-size="12" fill="#5a6270" text-anchor="middle">Cảnh báo bảo trì dự báo</text>
+    <text x="665" y="329" font-size="12" fill="#5a6270" text-anchor="middle">Predictive maintenance alert</text>
+    <text x="665" y="349" font-size="11" fill="#8a8f98" text-anchor="middle">trước khi hỏng hóc xảy ra</text>
+  </g>
+
+  <!-- arrows between panels -->
+  <line x1="255" y1="215" x2="280" y2="215" stroke="#1a1d23" stroke-width="3" marker-end="url(#arrow3)"/>
+  <line x1="520" y1="215" x2="545" y2="215" stroke="#1a1d23" stroke-width="3" marker-end="url(#arrow3)"/>
+  <defs>
+    <marker id="arrow3" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1a1d23"/>
+    </marker>
+  </defs>
+
+  <text x="400" y="35" font-size="15" fill="#1a1d23" text-anchor="middle" font-weight="600">
+    AI trong bảo trì dự báo đoàn tàu metro / AI-driven predictive maintenance for metro trains
+  </text>
+</svg>
