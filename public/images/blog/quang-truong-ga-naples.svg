@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <rect width="800" height="450" fill="#f3f5f4"/>
+
+  <!-- sky / ground band -->
+  <rect x="0" y="0" width="800" height="150" fill="#ffffff"/>
+  <rect x="0" y="150" width="800" height="300" fill="#e2e8e1"/>
+  <line x1="0" y1="150" x2="800" y2="150" stroke="#9fb09c" stroke-width="2"/>
+
+  <!-- plaza paving at grade -->
+  <rect x="0" y="140" width="800" height="10" fill="#d8dde1"/>
+  <g stroke="#c3c9cd" stroke-width="1">
+    <line x1="40" y1="140" x2="40" y2="150"/>
+    <line x1="90" y1="140" x2="90" y2="150"/>
+    <line x1="140" y1="140" x2="140" y2="150"/>
+    <line x1="560" y1="140" x2="560" y2="150"/>
+    <line x1="610" y1="140" x2="610" y2="150"/>
+    <line x1="660" y1="140" x2="660" y2="150"/>
+    <line x1="710" y1="140" x2="710" y2="150"/>
+    <line x1="760" y1="140" x2="760" y2="150"/>
+  </g>
+  <text x="90" y="128" font-size="12" fill="#5a6270" text-anchor="middle">Quảng trường</text>
+  <text x="90" y="141" font-size="12" fill="#5a6270" text-anchor="middle">Plaza</text>
+
+  <!-- street furniture: tree + bench on the plaza -->
+  <g>
+    <rect x="640" y="120" width="4" height="20" fill="#8a8f98"/>
+    <circle cx="642" cy="110" r="16" fill="#3a8a72"/>
+    <rect x="690" y="130" width="34" height="6" fill="#8a8f98"/>
+    <rect x="693" y="136" width="4" height="10" fill="#8a8f98"/>
+    <rect x="717" y="136" width="4" height="10" fill="#8a8f98"/>
+  </g>
+
+  <!-- nearby building block, left -->
+  <rect x="0" y="40" width="130" height="110" fill="#eef1f0" stroke="#c3c9cd" stroke-width="1.5"/>
+  <g fill="#c3c9cd">
+    <rect x="15" y="55" width="18" height="22"/>
+    <rect x="45" y="55" width="18" height="22"/>
+    <rect x="75" y="55" width="18" height="22"/>
+    <rect x="15" y="90" width="18" height="22"/>
+    <rect x="45" y="90" width="18" height="22"/>
+    <rect x="75" y="90" width="18" height="22"/>
+  </g>
+  <text x="65" y="25" font-size="12" fill="#8a8f98" text-anchor="middle">Nhà phố lân cận / adjacent buildings</text>
+
+  <!-- canopy over entrance -->
+  <polygon points="300,95 500,95 520,120 280,120" fill="#0a5c4a"/>
+  <text x="400" y="78" font-size="13" fill="#0a5c4a" text-anchor="middle" font-weight="600">Mái che lối vào / entrance canopy</text>
+
+  <!-- entrance landmark pylon with sign -->
+  <rect x="392" y="60" width="16" height="35" fill="#0a5c4a"/>
+  <rect x="372" y="40" width="56" height="22" rx="3" fill="#0a5c4a"/>
+  <text x="400" y="55" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">M</text>
+  <text x="400" y="30" font-size="12" fill="#1a1d23" text-anchor="middle">Biển hiệu nhận diện / landmark signage</text>
+
+  <!-- stairs down through plaza into station -->
+  <polygon points="320,120 480,120 460,260 340,260" fill="#5a6270"/>
+  <g stroke="#8a8f98" stroke-width="1.5">
+    <line x1="330" y1="140" x2="470" y2="140"/>
+    <line x1="333" y1="165" x2="467" y2="165"/>
+    <line x1="336" y1="190" x2="464" y2="190"/>
+    <line x1="339" y1="215" x2="461" y2="215"/>
+    <line x1="342" y1="240" x2="458" y2="240"/>
+  </g>
+  <text x="400" y="200" font-size="12" fill="#eef1f0" text-anchor="middle">Cầu thang / thang cuốn</text>
+  <text x="400" y="216" font-size="12" fill="#eef1f0" text-anchor="middle">Stairs / escalators</text>
+
+  <!-- arrow showing drainage away from stairwell -->
+  <g stroke="#3a8a72" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <path d="M 300 128 Q 260 150 230 170"/>
+    <path d="M 500 128 Q 540 150 570 170"/>
+  </g>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#3a8a72"/>
+    </marker>
+  </defs>
+  <text x="195" y="185" font-size="11" fill="#3a8a72" text-anchor="middle">thoát nước</text>
+  <text x="195" y="198" font-size="11" fill="#3a8a72" text-anchor="middle">drainage</text>
+  <text x="605" y="185" font-size="11" fill="#3a8a72" text-anchor="middle">thoát nước</text>
+  <text x="605" y="198" font-size="11" fill="#3a8a72" text-anchor="middle">drainage</text>
+
+  <!-- underground concourse space -->
+  <rect x="230" y="260" width="340" height="150" fill="#ffffff" stroke="#d8dde1" stroke-width="1.5"/>
+  <rect x="340" y="260" width="120" height="30" fill="#3a8a72"/>
+  <text x="400" y="281" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">Sảnh ga ngầm</text>
+
+  <g fill="#d8dde1">
+    <rect x="260" y="310" width="16" height="80"/>
+    <rect x="524" y="310" width="16" height="80"/>
+  </g>
+  <text x="400" y="360" font-size="12" fill="#8a8f98" text-anchor="middle">Không gian ga ngầm</text>
+  <text x="400" y="376" font-size="12" fill="#8a8f98" text-anchor="middle">Underground station concourse</text>
+
+  <text x="400" y="25" font-size="15" fill="#1a1d23" text-anchor="middle" font-weight="600">
+    Lối vào &amp; quảng trường ga metro / Metro station entrance &amp; plaza
+  </text>
+</svg>
