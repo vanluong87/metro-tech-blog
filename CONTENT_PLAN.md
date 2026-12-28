@@ -139,7 +139,7 @@ File này điều phối agent tự động viết bài hàng ngày (xem `.claud
 
 - [x] Ứng dụng trí tuệ nhân tạo (AI) trong bảo trì dự báo đoàn tàu metro — Hàn Quốc (Incheon) — `ai-bao-tri-du-bao-incheon`
 - [x] Thiết kế quảng trường & lối vào ga metro trên mặt đất (station entrance/plaza design) — Ý (Naples) — `quang-truong-ga-naples`
-- [ ] Vé điện tử liên thông đa phương thức MaaS (Mobility as a Service) cho hệ thống metro — Vương quốc Anh (Newcastle) — `maas-ve-dien-tu-newcastle`
+- [x] Vé điện tử liên thông đa phương thức MaaS (Mobility as a Service) cho hệ thống metro — Vương quốc Anh (Newcastle) — `maas-ve-dien-tu-newcastle`
 - [ ] Thi công hầm vượt sông bằng TBM đường kính lớn (large-diameter river-crossing TBM) — Hoa Kỳ (Washington D.C.) — `tbm-duong-kinh-lon-washington`
 - [ ] Ứng dụng năng lượng tái tạo & tiết kiệm năng lượng cho hệ thống metro — Canada (Vancouver) — `nang-luong-tai-tao-vancouver`
 - [ ] Kiểm soát tiếng ồn & cách âm trong toa tàu metro (train interior acoustics) — Nga (Novosibirsk) — `cach-am-toa-tau-novosibirsk`
