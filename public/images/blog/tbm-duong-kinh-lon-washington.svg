@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <rect width="800" height="450" fill="#f3f5f4"/>
+
+  <!-- ground / riverbank layers -->
+  <rect x="0" y="0" width="800" height="90" fill="#e7ebe6"/>
+  <rect x="0" y="90" width="800" height="260" fill="#dfe6de"/>
+  <rect x="0" y="350" width="800" height="100" fill="#d3ddd2"/>
+
+  <!-- riverbank surface on both sides -->
+  <line x1="0" y1="90" x2="190" y2="90" stroke="#9fb09c" stroke-width="2"/>
+  <line x1="610" y1="90" x2="800" y2="90" stroke="#9fb09c" stroke-width="2"/>
+  <g stroke="#9fb09c" stroke-width="2">
+    <line x1="30" y1="90" x2="20" y2="75"/>
+    <line x1="80" y1="90" x2="70" y2="75"/>
+    <line x1="130" y1="90" x2="120" y2="75"/>
+    <line x1="670" y1="90" x2="660" y2="75"/>
+    <line x1="720" y1="90" x2="710" y2="75"/>
+    <line x1="770" y1="90" x2="760" y2="75"/>
+  </g>
+
+  <!-- river water body -->
+  <path d="M190,90 L220,130 L580,130 L610,90 Z" fill="#bcd3e6"/>
+  <rect x="220" y="130" width="360" height="55" fill="#a9c8e0"/>
+  <path d="M220,185 Q400,200 580,185 L580,130 L220,130 Z" fill="#a9c8e0"/>
+
+  <!-- water surface ripples -->
+  <path d="M225,105 q15,-7 30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0"
+        fill="none" stroke="#7fa8d9" stroke-width="2" opacity="0.7"/>
+  <text x="400" y="118" font-size="13" fill="#2f5b85" text-anchor="middle">sông / river</text>
+
+  <!-- riverbed line -->
+  <path d="M220,185 Q400,200 580,185" fill="none" stroke="#8a9a86" stroke-width="2"/>
+  <text x="400" y="202" font-size="11" fill="#5a6270" text-anchor="middle">đáy sông / riverbed</text>
+
+  <!-- minimum cover depth indicator -->
+  <g stroke="#5a6270" stroke-width="1.5">
+    <line x1="400" y1="195" x2="400" y2="245"/>
+    <line x1="390" y1="195" x2="410" y2="195"/>
+    <line x1="390" y1="245" x2="410" y2="245"/>
+  </g>
+  <text x="415" y="225" font-size="11" fill="#5a6270">lớp phủ tối thiểu</text>
+  <text x="415" y="238" font-size="11" fill="#5a6270">min. cover</text>
+
+  <!-- completed segmental lining rings behind shield -->
+  <g stroke="#5a6270" stroke-width="2" fill="none">
+    <circle cx="110" cy="300" r="62"/>
+    <circle cx="110" cy="300" r="48"/>
+    <line x1="110" y1="238" x2="110" y2="252"/>
+    <line x1="110" y1="348" x2="110" y2="362"/>
+    <line x1="48" y1="300" x2="62" y2="300"/>
+  </g>
+  <text x="110" y="378" font-size="12" fill="#5a6270" text-anchor="middle">vỏ hầm / lining</text>
+
+  <g stroke="#5a6270" stroke-width="2" fill="none">
+    <circle cx="235" cy="300" r="62"/>
+    <circle cx="235" cy="300" r="48"/>
+  </g>
+
+  <!-- dual-track space inside tunnel (illustrating large diameter) -->
+  <g stroke="#8a8f98" stroke-width="2" fill="none">
+    <line x1="210" y1="325" x2="260" y2="325"/>
+    <line x1="210" y1="275" x2="260" y2="275"/>
+  </g>
+
+  <!-- TBM shield body (large diameter) -->
+  <rect x="305" y="238" width="190" height="124" rx="62" fill="#0a5c4a" opacity="0.9"/>
+  <text x="400" y="290" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="600">TBM đường kính lớn</text>
+  <text x="400" y="308" font-size="12" fill="#eafff6" text-anchor="middle">Large-diameter TBM</text>
+
+  <!-- cutter head -->
+  <circle cx="555" cy="300" r="62" fill="#0a5c4a"/>
+  <g stroke="#eafff6" stroke-width="3">
+    <line x1="555" y1="238" x2="555" y2="362"/>
+    <line x1="493" y1="300" x2="617" y2="300"/>
+    <line x1="511" y1="256" x2="599" y2="344"/>
+    <line x1="511" y1="344" x2="599" y2="256"/>
+  </g>
+  <circle cx="555" cy="300" r="62" fill="none" stroke="#06392e" stroke-width="3"/>
+
+  <!-- advance direction arrow -->
+  <line x1="630" y1="300" x2="695" y2="300" stroke="#1a1d23" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="662" y="286" font-size="12" fill="#1a1d23" text-anchor="middle">hướng đào / advance</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1a1d23"/>
+    </marker>
+  </defs>
+
+  <text x="400" y="405" font-size="14" fill="#1a1d23" text-anchor="middle" font-weight="600">
+    TBM đường kính lớn đào hầm vượt sông / Large-diameter river-crossing TBM
+  </text>
+</svg>
