@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <rect width="800" height="450" fill="#f3f5f4"/>
+
+  <!-- Left: clean grid source panel -->
+  <rect x="20" y="70" width="190" height="300" rx="8" fill="#ffffff" stroke="#d8dde1"/>
+  <text x="115" y="98" font-size="13" fill="#1a1d23" text-anchor="middle" font-weight="600">Lưới điện sạch</text>
+  <text x="115" y="114" font-size="11" fill="#5a6270" text-anchor="middle">Clean power grid</text>
+
+  <!-- hydro dam icon -->
+  <rect x="45" y="140" width="140" height="60" fill="#e2e8e1"/>
+  <rect x="45" y="140" width="140" height="18" fill="#8a8f98"/>
+  <path d="M60,158 L60,190 M90,158 L90,196 M120,158 L120,188 M150,158 L150,194" stroke="#5a97a0" stroke-width="6" stroke-linecap="round"/>
+  <text x="115" y="215" font-size="11" fill="#5a6270" text-anchor="middle">Thủy điện / Hydropower</text>
+
+  <!-- wind turbine icon -->
+  <g transform="translate(115,275)">
+    <line x1="0" y1="0" x2="0" y2="55" stroke="#8a8f98" stroke-width="4"/>
+    <circle cx="0" cy="0" r="4" fill="#5a6270"/>
+    <line x1="0" y1="0" x2="28" y2="-14" stroke="#0a5c4a" stroke-width="4" stroke-linecap="round"/>
+    <line x1="0" y1="0" x2="-22" y2="-22" stroke="#0a5c4a" stroke-width="4" stroke-linecap="round"/>
+    <line x1="0" y1="0" x2="-6" y2="26" stroke="#0a5c4a" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="115" y="345" font-size="11" fill="#5a6270" text-anchor="middle">Năng lượng tái tạo khác</text>
+  <text x="115" y="360" font-size="10" fill="#5a6270" text-anchor="middle">Other renewables</text>
+
+  <!-- arrow to metro system -->
+  <line x1="215" y1="220" x2="260" y2="220" stroke="#1a1d23" stroke-width="3" marker-end="url(#arrowA)"/>
+
+  <!-- Center: metro system panel -->
+  <rect x="265" y="70" width="270" height="300" rx="8" fill="#ffffff" stroke="#d8dde1"/>
+  <text x="400" y="98" font-size="13" fill="#1a1d23" text-anchor="middle" font-weight="600">Hệ thống metro</text>
+  <text x="400" y="114" font-size="11" fill="#5a6270" text-anchor="middle">Metro system</text>
+
+  <!-- simple train silhouette -->
+  <rect x="300" y="140" width="200" height="50" rx="10" fill="#0a5c4a"/>
+  <rect x="312" y="150" width="30" height="20" rx="3" fill="#f3f5f4"/>
+  <rect x="352" y="150" width="30" height="20" rx="3" fill="#f3f5f4"/>
+  <rect x="392" y="150" width="30" height="20" rx="3" fill="#f3f5f4"/>
+  <rect x="432" y="150" width="30" height="20" rx="3" fill="#f3f5f4"/>
+  <circle cx="320" cy="195" r="7" fill="#3a3f47"/>
+  <circle cx="480" cy="195" r="7" fill="#3a3f47"/>
+  <text x="400" y="222" font-size="11" fill="#5a6270" text-anchor="middle">Lực kéo &amp; phanh tái sinh</text>
+  <text x="400" y="236" font-size="10" fill="#5a6270" text-anchor="middle">Traction &amp; regenerative braking</text>
+
+  <!-- station building icon -->
+  <rect x="315" y="260" width="170" height="60" fill="#e2e8e1" stroke="#8a8f98"/>
+  <rect x="330" y="272" width="30" height="18" fill="#d8dde1"/>
+  <rect x="370" y="272" width="30" height="18" fill="#d8dde1"/>
+  <rect x="410" y="272" width="30" height="18" fill="#e6c84a"/>
+  <rect x="450" y="272" width="20" height="30" fill="#8a8f98"/>
+  <text x="400" y="338" font-size="11" fill="#5a6270" text-anchor="middle">Nhà ga: LED, BMS, thang cuốn</text>
+  <text x="400" y="352" font-size="10" fill="#5a6270" text-anchor="middle">Station: LED, BMS, escalators</text>
+
+  <!-- arrow to savings box -->
+  <line x1="545" y1="220" x2="585" y2="220" stroke="#1a1d23" stroke-width="3" marker-end="url(#arrowA)"/>
+
+  <!-- Right: efficiency measures panel -->
+  <rect x="590" y="70" width="190" height="300" rx="8" fill="#ffffff" stroke="#d8dde1"/>
+  <text x="685" y="98" font-size="13" fill="#1a1d23" text-anchor="middle" font-weight="600">Tiết kiệm năng lượng</text>
+  <text x="685" y="114" font-size="11" fill="#5a6270" text-anchor="middle">Energy savings</text>
+
+  <g font-size="11" fill="#1a1d23">
+    <circle cx="608" cy="150" r="4" fill="#0a5c4a"/>
+    <text x="620" y="154">Phanh tái sinh</text>
+    <text x="620" y="168" font-size="10" fill="#5a6270">Regenerative braking</text>
+
+    <circle cx="608" cy="192" r="4" fill="#0a5c4a"/>
+    <text x="620" y="196">Chiếu sáng LED</text>
+    <text x="620" y="210" font-size="10" fill="#5a6270">LED lighting</text>
+
+    <circle cx="608" cy="234" r="4" fill="#0a5c4a"/>
+    <text x="620" y="238">Quản lý tòa nhà (BMS)</text>
+    <text x="620" y="252" font-size="10" fill="#5a6270">Building management</text>
+
+    <circle cx="608" cy="276" r="4" fill="#0a5c4a"/>
+    <text x="620" y="280">Tối ưu biểu đồ chạy tàu</text>
+    <text x="620" y="294" font-size="10" fill="#5a6270">Schedule optimization</text>
+
+    <circle cx="608" cy="318" r="4" fill="#0a5c4a"/>
+    <text x="620" y="322">Đoàn tàu nhẹ hơn</text>
+    <text x="620" y="336" font-size="10" fill="#5a6270">Lighter rolling stock</text>
+  </g>
+
+  <defs>
+    <marker id="arrowA" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1a1d23"/>
+    </marker>
+  </defs>
+
+  <text x="400" y="35" font-size="15" fill="#1a1d23" text-anchor="middle" font-weight="600">
+    Năng lượng tái tạo &amp; tiết kiệm năng lượng cho metro / Renewable &amp; efficient metro energy
+  </text>
+  <text x="400" y="408" font-size="12" fill="#5a6270" text-anchor="middle">Vancouver, Canada — SkyTrain</text>
+</svg>
