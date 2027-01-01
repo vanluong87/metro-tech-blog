@@ -143,7 +143,7 @@ File này điều phối agent tự động viết bài hàng ngày (xem `.claud
 - [x] Thi công hầm vượt sông bằng TBM đường kính lớn (large-diameter river-crossing TBM) — Hoa Kỳ (Washington D.C.) — `tbm-duong-kinh-lon-washington`
 - [x] Ứng dụng năng lượng tái tạo & tiết kiệm năng lượng cho hệ thống metro — Canada (Vancouver) — `nang-luong-tai-tao-vancouver`
 - [x] Kiểm soát tiếng ồn & cách âm trong toa tàu metro (train interior acoustics) — Nga (Novosibirsk) — `cach-am-toa-tau-novosibirsk`
-- [ ] Quản lý cấp phép & phê duyệt pháp lý liên ngành cho dự án metro — Brazil (Rio de Janeiro) — `cap-phep-phap-ly-rio-de-janeiro`
+- [x] Quản lý cấp phép & phê duyệt pháp lý liên ngành cho dự án metro — Brazil (Rio de Janeiro) — `cap-phep-phap-ly-rio-de-janeiro`
 - [ ] Kiểm soát lún sụt nền đất do khai thác nước ngầm quá mức khi thi công metro — Trung Quốc (Thành Đô) — `lun-sut-dat-chengdu`
 - [ ] Hệ thống quản lý tòa nhà ga tích hợp tiết kiệm năng lượng (BMS) — Hy Lạp (Thessaloniki) — `bms-ga-thessaloniki`
 - [ ] Đào tạo chuyển giao vận hành cho dự án metro vốn ODA/vay quốc tế — Ấn Độ (Mumbai) — `chuyen-giao-oda-mumbai`
